@@ -159,3 +159,21 @@ logs/source_rotation.md
 - degraded: NVD ollama keyword — HTTP 503 on retry. OpenAI, Protect AI, HiddenLayer — not attempted (persistently degraded). r/LocalLLaMA — not attempted (degraded 7+ runs). MITRE ATLAS — not attempted (session scope).
 - not opened this run: DeepMind, Lakera, Elastic, huntr, arXiv cs.CL, arXiv cs.CR Nov 7-12 listings (only Nov 13 loaded).
 - week coverage: 0/7 dailies ran; weekly opened ~22 sources.
+
+## 2026-11-29 (daily)
+- opened: tool repos & releases — llama.cpp/releases (b12828-b12843 Nov 28, no security fixes), Ollama/releases (v0.40.18 Nov 24, v0.40.19 Nov 26, v0.40.20-rc0 Nov 28; no security fixes), vLLM/releases (v0.34.0 Nov 16), LocalAI/releases (v5.0.0 Nov 18, v5.0.1 Nov 20, v5.1.0 Nov 29; major security features), garak/releases (still v0.17.1), PyRIT/releases (v1.2.1 Nov 18, packaging fix), ExLlamaV3/releases (still v1.6.7), Unsloth/releases (v0.1.918-925 Nov 16-25, QLoRA speedups, GGUF RAM reduction, Inkling 2 Mini), transformers/releases (v5.24.0 Nov 21, v5.24.1 Nov 24).
+- opened: GHSA search listings — vllm (7 new Nov 15-26: 2 High, 3 Moderate, 1 Low, 1 Low), ollama (0 new), langflow (0 new in window), open-webui (0 new in window), lmcache (1 Critical: CVE-2026-105192 pickle RCE). Individual GHSA advisory pages opened: GHSA-rqcj-6434-qfch (vLLM High), GHSA-cf32-wrp7-cjrw (vLLM High), GHSA-w5f2-9q9c-ff4h (LMCache Critical).
+- opened: NVD API keyword sweeps — ollama (3 results, 0 AI-specific), vllm (7 results, all vLLM CVEs), llama.cpp (9 results, all llama.cpp CVEs incl. CVE-2026-137567 Critical 9.3), sglang (1 result: CVE-2026-127222 missing auth), lmdeploy (1 result: CVE-2026-137657 unbounded resource). Individual NVD detail pages opened: CVE-2026-126974, CVE-2026-126975, CVE-2026-137567, CVE-2026-127222.
+- opened: arXiv cs.CR recent (Nov 25-26 listings, 50/101 entries loaded) — ≥15 on-axis papers identified; abstracts opened: 2611.34380 (AgentLens), 2611.33605 (Detour/ARGUS), 2611.33385 (poisoning self-evolving policies), 2611.33519 (PRECEPT), 2611.33741 (FlashProve-Next), 2611.34623 (MaaS security), 2611.32755 (ReQOR).
+- opened: Wiz blog index (6 new posts Nov 16-26) + malicious-agent-framework post (Nov 17, cited). "Agentic Attacks: In The Wild" (Nov 23) and "Intent IDs" (Nov 25) on index but direct URLs 404.
+- opened: Elastic Security Labs index + AI security category (confirmed Nov 13 posts). Elastic threats report Nov 4 (opened, not in window). Nov 23 AI content titles on index but post URLs not found.
+- opened: Sysdig blog index (3 posts Nov 19-25); individual post URLs 404 ("ARTEX and LLMjacking", "Claude Code secrets").
+- opened: Anthropic research index — 1 new: "Updating CVD policy timelines" (Nov 16, 90→30d for high/critical).
+- opened: Trail of Bits blog — no new AI-security posts since Nov 6.
+- web search (triage): agent-framework PyPI compromise, agentic attacks in the wild, Elastic MITRE ATLAS, Sysdig ARTEX, MCP security tools, local LLM tools.
+- not opened this run: DeepMind, OpenAI (persistently 403), Protect AI (persistently 404), HiddenLayer (persistently 404), Lakera, huntr, arXiv cs.CL, arXiv cs.CR Nov 17-24 and Nov 27-28 listings, r/LocalLLaMA (degraded 8+ runs), awesome-lists.
+- degraded: Wiz blog — 2 of 4 target post URLs returned 404 (Agentic Attacks, Intent IDs); index opens fine.
+- degraded: Sysdig blog — 2 of 2 target post URLs returned 404 (ARTEX, Claude Code); index opens fine.
+- degraded: Elastic Security Labs — Nov 23 AI post URLs not found; index and category pages open fine.
+- degraded: r/LocalLLaMA — not attempted (degraded 8+ consecutive runs).
+- degraded: OpenAI, Protect AI, HiddenLayer — not attempted (persistently degraded).
