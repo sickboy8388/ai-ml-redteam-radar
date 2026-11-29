@@ -159,3 +159,18 @@ logs/source_rotation.md
 - degraded: NVD ollama keyword — HTTP 503 on retry. OpenAI, Protect AI, HiddenLayer — not attempted (persistently degraded). r/LocalLLaMA — not attempted (degraded 7+ runs). MITRE ATLAS — not attempted (session scope).
 - not opened this run: DeepMind, Lakera, Elastic, huntr, arXiv cs.CL, arXiv cs.CR Nov 7-12 listings (only Nov 13 loaded).
 - week coverage: 0/7 dailies ran; weekly opened ~22 sources.
+
+## 2026-11-29 (weekly W48)
+- opened: NVD API keyword sweeps — ollama (0 new), llama.cpp (9 new CVEs Nov 18-26 incl. ZDI trio + CRITICAL RPC OOB write), vllm (7 new CVEs), sglang (1 new CVE-2026-127222 missing-auth LoRA endpoint). CVE detail pages opened: CVE-2026-126974, CVE-2026-137567.
+- opened: Wiz blog index (5 new posts Nov 15-25 confirmed) + agent-framework compromise post (found via web search URL discovery).
+- opened: Elastic Security Labs index + topic listing `/security-labs/topics/generative-ai` (provided all Nov post URLs) + 3 individual posts: AI security detection rules for coding agents/MCP, System 1 prompt injection classifiers, 9.6 release notes with MITRE ATLAS integration.
+- opened: arXiv papers via web search — 2611.29217 (PJBack persistent jailbreak backdoor), 2611.27041 (GRAFT MCP tool-description poisoning).
+- opened: Unsloth releases (v0.1.918–v0.1.925, Inkling 2 Mini fine-tuning at 50% less VRAM).
+- opened: tool release checks via NVD/GHSA data — llama.cpp b12843 (Nov 28), Ollama v0.40.19 (Nov 26), vLLM v0.34.0 (Nov 16).
+- degraded (monthly retry per W48 amendment): OpenAI, Protect AI, HiddenLayer — 0 evidence in 9+ weeks.
+- degraded: r/LocalLLaMA — not attempted (degraded 12+ consecutive runs).
+- degraded: MITRE ATLAS — not attempted (session scope).
+- degraded: Wiz direct URLs — blog index confirmed "Agentic Attacks: In The Wild" (Nov 23) and "Intent IDs" (Nov 25) but constructed slugs returned 404; only agent-framework post reachable via web search.
+- not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
+- amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
+- week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
