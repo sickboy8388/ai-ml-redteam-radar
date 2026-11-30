@@ -174,3 +174,18 @@ logs/source_rotation.md
 - not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
 - amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
+
+## 2026-11-30 (daily)
+- opened: tool repos & releases — llama.cpp/releases (b12844–b12856 Nov 29-30, no security fixes), Ollama/releases (v0.40.20-rc0 Nov 28, llama-server bump), vLLM/releases (still v0.34.0), ExLlamaV3/releases (still v1.6.7), Unsloth/releases (v0.1.918–v0.1.925 Nov 16-25, Inkling 2 Mini fine-tuning 50% less VRAM, decode 1.9× faster on 8–12 GB).
+- opened: GHSA search listings — ollama (no new since Oct 25), vllm (no new since Oct 28), llama.cpp (2 new Moderate Nov 29: CVE-2026-138092 ggml_roll, CVE-2026-138094 ggml_acc_impl), open-webui (no new since Oct 13), langflow (no new since Nov 8), sglang (no new since Nov 18).
+- opened: NVD API keyword sweeps — ollama (0 relevant), llama.cpp (9 CVEs in range, 2 new since weekly: CVE-2026-138092/138094 Nov 29), vllm (6 CVEs in range, all known from weekly), sglang (1 CVE known from weekly).
+- opened: arXiv cs.CR recent (Nov 26 listing) — ≥6 on-axis papers: 2611.34380 (AgentLens agent auditing), 2611.33385 (defense policy poisoning), 2611.33605 (agent recovery risks/ARGUS), 2611.32755 (ReQOR QCB repair), 2611.33519 (PRECEPT coding agent security), 2611.34278 (latent multi-agent security).
+- opened: Wiz blog index + "Agentic Attacks: In The Wild" (Nov 23, cited) + "Intent IDs" (Nov 25, cited) — W48 slug-mismatch RESOLVED (correct URLs: /blog/agentic-attacks-artex-offensive-ai-frameworks and /blog/agentic-offensive-frameworks-intent-ids-artex-cairn).
+- opened: Elastic Security Labs index + "Agent-framework PyPI compromise 6-min detection" (Nov 18, queued) + "MITRE ATLAS comes to Elastic Security" (Nov 20).
+- opened: Sysdig blog index + "ARTEX, and the offensive tool powered by LLMjacking" (Nov 20, cited).
+- opened: Trail of Bits blog — no new AI-security posts since Nov 6.
+- opened: Anthropic research index — no new on-axis posts since Nov 16 (disclosure policy change).
+- web search (triage): Sysdig Claude Code secrets (Apiiro primary found, not opened), LLM red team MCP security tools November 2026, r/LocalLLaMA consumer GPU November 2026.
+- degraded: Sysdig "Claude Code don't ask again" (Nov 25) — HTTP 404 on direct URL; story is from Apiiro, not Sysdig; queued.
+- degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
+- not opened this run: Microsoft AI Red Team, DeepMind, Lakera, huntr, OpenAI/Protect AI/HiddenLayer (monthly retry not due), LocalAI releases, garak releases, promptfoo releases, transformers releases, PyRIT releases, arXiv cs.CL, arXiv cs.CR Nov 27-30 listings, community pulse, awesome-lists, ATLAS.
