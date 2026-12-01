@@ -174,3 +174,19 @@ logs/source_rotation.md
 - not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
 - amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
+
+## 2026-12-01 (daily)
+- opened: tool repos & releases — llama.cpp/releases (b12855-b12887, Nov 30-Dec 1, no security fixes), Ollama/releases (v0.40.20-rc0 Nov 28, no security fixes), vLLM/releases (still v0.34.0), ExLlamaV3/releases (v1.6.8 Dec 1, improved CPU offloading), Unsloth/releases (v0.1.924-v0.1.926 Nov 24-30, MoE LRU offloading <16GB GPUs), garak/releases (still v0.17.1), promptfoo/releases (0.126.0 Nov 18, credential redaction).
+- opened: GHSA search listings — vllm (1 new: GHSA-73vm-hrfq-9rf9 CVE-2026-139818 Moderate Nov 30), ollama (no new since Oct 25), litellm (7 new Nov 23-24: 2 High RCE incl. GHSA-r292-cv88-8fr7 MCP command injection + GHSA-hq8p-44jw-2jhm pass-through code injection, 5 Moderate), langflow (no new since Nov 8), open-webui (no new since Oct 13), sglang (no new since Nov 18).
+- opened: NVD API keyword sweeps — llama.cpp (2 new: CVE-2026-138092 CVSS 4.3 ggml_roll integer overflow, CVE-2026-138094 CVSS 3.2 ggml_acc_impl numeric truncation; both Nov 29), ollama (0 new), vllm (1 new: CVE-2026-139818 CVSS 4.0/5.3 multimodal mm_hashes), sglang (0 new). Detail pages opened for all 3 new CVEs.
+- opened: arXiv cs.CR recent (Mon 30 Nov listing, 50/71 entries loaded) — 19+ on-axis papers; abstracts opened: 2611.36552 (SCAN-MCP 10K+ servers), 2611.37500 (Denial to Detour auth bypass), 2611.37071 (DefenseComposer 0% ASR), 2611.36530 (Argus eBPF defense), 2611.36948 (skill scanner taxonomy), 2611.35948 (MAP MCP DB privilege), 2611.35481 (MobiBound mobile exfiltration), 2611.35561 (LLM backdoor from weight summary), 2611.35163 (clustering stateful defenses).
+- opened: Wiz blog index (3 new posts Nov 30); Wiz Workstation Sensor post opened (product announcement, agentic endpoint security).
+- opened: Elastic Security Labs index — no new posts since Nov 23.
+- opened: Trail of Bits blog — no new posts since Nov 6.
+- opened: Anthropic research index — no new posts since Nov 25.
+- opened: Sysdig blog index — most recent post Nov 25 (Claude Code secrets); slug 404.
+- web search (triage): MCP security tools Nov-Dec 2026; LLM red team tool releases Dec 2026; Wiz "agentic attacks in the wild"; Sysdig Claude Code secrets.
+- degraded: Sysdig "Claude Code don't ask again" post — constructed slug 404; research attributed to Apiiro.
+- degraded: Wiz "In The Wild" (Nov 23) and "Intent IDs" (Nov 25) — direct URLs still 404 (2nd consecutive run).
+- degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
+- not opened this run: Microsoft AI Red Team, DeepMind, Lakera, huntr, LocalAI/releases, transformers/releases, PyRIT/releases, arXiv cs.CL, arXiv cs.CR Nov 28 listing + Nov 30 entries 51-71, community pulse, awesome-lists, ATLAS.
