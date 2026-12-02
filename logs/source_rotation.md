@@ -174,3 +174,15 @@ logs/source_rotation.md
 - not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
 - amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
+
+## 2026-12-02 (daily)
+- opened: NVD API keyword sweeps — ollama (3 CVEs in 3rd-party frontends: FlowIntel CVE-2026-133631, one-hub CVE-2026-133875, LaraDashboard CVE-2026-137543), llama.cpp (9 total, 5 new since W48: CVE-2026-133710 RCE CVSS4 8.5, CVE-2026-137057 remote DoS CVSS4 8.7, CVE-2026-134540 remote, CVE-2026-138092 local, CVE-2026-138094 local), vllm (7 total, 1 new: CVE-2026-139818 Moderate Nov 30), sglang (2 total, 1 new: CVE-2026-140260 Low Dec 1), lmdeploy (1, no new), LM Studio (0). CVE detail pages opened: CVE-2026-133710, CVE-2026-137057, CVE-2026-133875.
+- opened: GHSA listings — ollama (no new after Nov 26), vllm (1 new: GHSA-73vm-hrfq-9rf9 CVE-2026-139818 Moderate Nov 30), sglang (1 new: GHSA-p8wj-937f-6rhx CVE-2026-140260 Low Dec 1), langflow (no new after Nov 8), open-webui (no new after Oct 13).
+- opened: tool repos — llama.cpp/releases (b12910-b12921 Dec 2, b12910 NUL-byte GGUF key validation), Ollama/releases (v0.40.20-rc1 Nov 28), vLLM/releases (still v0.34.0), LocalAI/releases (v5.0.0-v5.1.1 Nov 18-30), garak/releases (still v0.17.1), promptfoo/releases (0.126.0 Nov 18), ExLlamaV3/releases (v1.6.8 Dec 1), Unsloth/releases (v0.1.925-926 Nov 25-30), transformers/releases (v5.24.0-v5.25.0 Nov 21-Dec 1, Hub kernels by default in v5.25.0).
+- opened: Wiz blog index + "Agentic Attacks: In The Wild" (Nov 23, slug: agentic-attacks-artex-offensive-ai-frameworks) + "Intent IDs" (Nov 25, slug: agentic-offensive-frameworks-intent-ids-artex-cairn). Resolves prior 404s.
+- opened: Elastic Security Labs index (no new posts after Nov 23).
+- opened: arXiv cs.CR Dec 2 listing (50/72 entries) — ≥7 on-axis papers. Abstracts opened: 2612.01145 (refusal steering), 2612.00859 (SPAR RAG poisoning), 2612.00836 (PAMA vuln detection agent evasion), 2612.02318 (AETHON PI defense), 2612.01175 (WITNESS execution evidence).
+- opened: Anthropic research index (no security posts after Nov 20), Trail of Bits blog (1 post Dec 1, lattice crypto — not on-axis), Sysdig blog index (confirmed Claude Code post Nov 25 — 404 on direct URL; attributed to Apiiro research).
+- opened: Hacker News front page (community pulse triage — no directly on-axis items).
+- degraded: Sysdig "Claude Code" post slug (404), r/LocalLLaMA (not attempted, degraded 13+ runs), MITRE ATLAS (not attempted, session scope), OpenAI/Protect AI/HiddenLayer (monthly retry not due).
+- not opened: Microsoft AI Red Team, DeepMind, Lakera, huntr, arXiv cs.CL, arXiv cs.CR Nov 29-Dec 1 listings (only Dec 2 loaded), PyRIT releases, SGLang releases, awesome-lists (search only).
