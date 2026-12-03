@@ -174,3 +174,22 @@ logs/source_rotation.md
 - not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
 - amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
+
+## 2026-12-03 (daily — first since 2026-11-06)
+- opened: tool repos — llama.cpp/releases (b12929-b12939, Dec 2-3), Ollama/releases (v0.40.20-rc1 Nov 28), vLLM/releases (still v0.34.0), SGLang/releases (still v0.5.23), LocalAI/releases (v5.0.0-v5.1.1 Nov 18-30), ExLlamaV3/releases (v1.6.8-1.6.9 Dec 1-2), Unsloth/releases (v0.1.924-v0.1.926-beta Nov 24-30), transformers/releases (v5.23.0-v5.25.1 Nov 13-Dec 2).
+- opened: GHSA listings — llama.cpp (2 new Moderate Nov 29: CVE-2026-138092, CVE-2026-138094), vllm (no new after Nov 15), ollama (no new after Nov 26), sglang (1 new Low Dec 1: CVE-2026-140260), langflow (25 new Dec 3 incl. 3 MCP-specific High), open-webui (no new).
+- opened: NVD API keyword sweeps — ollama (0 new), llama.cpp (2 new Nov 29, same as GHSA), vllm (1 new Nov 30: CVE-2026-139818), sglang (1 new Dec 1, same as GHSA). ~6s sleep between calls.
+- opened: Wiz blog — "Agentic Attacks in the Wild" (Nov 23, correct slug found via web search), "Intent IDs" (Nov 25, correct slug found via web search). Both cited as evidence.
+- opened: Sysdig blog — "ARTEX and the offensive tool powered by LLMjacking five months earlier" (Nov 20). Cited as evidence.
+- opened: CSA — "Self-Funding Agents: ARTEX Campaigns Harvesting AI-Gateway Keys" (Nov 18). Cited as evidence.
+- opened: Elastic Security Labs — "Trouble with Trust" Nov 2026 threat report, "AI Agent Attack Detection: Hugging Face Breach" (Jul 31). Queued.
+- opened: arXiv cs.CR recent (Dec 1-3 listings, ~50 entries loaded) — 5 on-axis paper abstracts opened: 2612.04309 (Multi Surface Attack), 2612.03586 (SemFW), 2612.03557 (LotAGuard), 2612.02513 (Forensic MCP), 2612.02318 (AETHON).
+- opened: Langflow GHSA individual pages — GHSA-mhqr-6rm2-mjgp (MCP tool-listing), GHSA-mh7g-pmw7-65vw (MCP tool-call), GHSA-8vgg-2v64-cxf3 (MCP endpoint SSRF), GHSA-24g9-9mwp-xw9q (agent-to-agent discovery).
+- opened: Trail of Bits blog (no AI security posts Nov 29-Dec 3), Anthropic research (no security posts), DeepMind blog (no security posts), Sysdig blog index (no new AI posts since Nov 25).
+- opened: Hacker News front page (1 on-axis story: "Agent harnesses need their eBPF").
+- opened: NVD CVE detail pages — CVE-2026-139818 (vLLM multimodal UUID).
+- web search: Wiz ARTEX slugs, Sysdig ARTEX URL, arXiv Dec 2026 agent security, Elastic Dec 2026, garak December 2026, LLM red team / MCP security new tools 2026.
+- degraded (monthly retry not due): OpenAI, Protect AI, HiddenLayer — last retried Nov 29.
+- degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
+- degraded: MITRE ATLAS — not attempted (session scope).
+- not opened this run: Microsoft AI Red Team, Lakera, huntr, arXiv cs.CL, promptfoo releases, PyRIT releases, garak releases, awesome-lists, ATLAS.
