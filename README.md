@@ -2,22 +2,22 @@
 
 ![trends](https://img.shields.io/badge/trends-5-3266ad?style=flat-square)
 ![accelerating](https://img.shields.io/badge/accelerating-3-e8590c?style=flat-square)
-![watchlist](https://img.shields.io/badge/watchlist-15-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--11--29-2f9e44?style=flat-square)
+![watchlist](https://img.shields.io/badge/watchlist-19-6c757d?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--05-2f9e44?style=flat-square)
 
 Autonomous tracker of the AI/ML security frontier — local & self-hosted model stacks, LLM
 red teaming, AI supply-chain security, AI-assisted offense/defense, and AI security
 standards — curated for a red team operator working with local models. Derived from
 [TRENDS.md](TRENDS.md); regenerated on every scan.
 
-## Since last scan (2026-11-29, weekly)
+## Since last scan (2026-12-05, daily)
 
-- **ai-supplychain-001** PROMOTED emerging→accelerating: Microsoft agent-framework 1.26.1/1.26.2 compromised on PyPI (Nov 17) — .pth startup-hook credential stealer; second independent AI package compromise after litellm (Oct 21); Cairn agentic framework tooling; 3 confirmed victim exfiltrations.
-- **local-inference-001** (accelerating, held): ZDI-coordinated llama.cpp RCE trio (CVE-2026-126974/126975/126976, Nov 18) + CVE-2026-137567 RPC OOB write (CVSS4 9.3 CRITICAL, Nov 26). 7 new vLLM CVEs. 16 new CVEs total across the stack.
-- **agentic-injection-001** (accelerating, held): PJBack persistent jailbreak backdoor (93.9% ASR), GRAFT MCP tool-description poisoning. DEFENSE MILESTONE: Elastic Security 9.6 ships 143 AI detection rules + PI classifiers + MITRE ATLAS mappings.
-- **llm-frontend-001** (emerging, held): no new advisories since Nov 8 — at 21-day dormancy threshold.
-- **agentic-offensive-ops-001** (emerging, held): Wiz published 2 new posts (Nov 23, 25) but direct URLs unreachable; Cairn bridges to supply-chain trend.
-- **Queue**: 15 live; 2 amendments applied (SGLang added, 404 blogs downgraded to monthly retry).
+- **llm-frontend-001** (emerging, held): DORMANCY AVERTED — Langflow Dec 3 batch: 25+ new GHSAs (1.0.0–1.13.0) including 3 MCP-specific High vulns (CVE-2026-128867/128876/128877, MCP tool-call/listing code exec + MCP endpoint SSRF). First MCP-specific infrastructure CVEs in a front-end.
+- **agentic-offensive-ops-001** (emerging, held): Wiz "In The Wild" (Nov 23) and "Intent IDs" (Nov 25) NOW OPENED with correct URLs — >1,400 exposed ARTEX consoles, real-world campaigns across dozens of orgs, Intent IDs as detection technique. Promoted from observation queue.
+- **local-inference-001** (accelerating, held): CVE-2026-137057 llama.cpp integer underflow (8.7), CVE-2026-145037 vLLM protection bypass (7.1), plus 6 more moderate/low CVEs across vLLM and SGLang. llama.cpp b13004, Ollama v0.40.21.
+- **agentic-injection-001** (accelerating, held): arXiv Dec 3-4 carries ≥6 papers — OverReach MCP gateway bypass, PrismGuard defense (attack success 36→8%), PvP tool poisoning detection (91.7% TPR), PI systemic vulnerability study (memory poisoning 94%, controls cut to 11%).
+- **ai-supplychain-001** (accelerating, held): no new evidence.
+- **Queue**: 19 live; 2 promoted to evidence, 4 new items added.
 
 ## Trends
 
@@ -25,28 +25,29 @@ seed 0 · emerging 2 · accelerating 3 · mainstreaming 0 · dormant 0
 
 | Trend | Stage | Latest signal |
 |---|---|---|
-| [Self-hosted inference server attack surface (GGUF parsing, server UAFs, unauth APIs)](TRENDS.md#trends) | accelerating | [2026-11-26](https://nvd.nist.gov/vuln/detail/CVE-2026-137567) — llama.cpp RPC server OOB write (CVSS4 9.3 CRITICAL): unauthenticated heap write via zero-element tensors; b11450–b12658 |
-| [Agentic prompt-injection & agent-subsystem attacks (tools, skills, memory, hooks)](TRENDS.md#trends) | accelerating | [2026-11-22](https://arxiv.org/abs/2611.29217) — PJBack: persistent jailbreak backdoor with 93.9% ASR across 8 LLMs (7B–70B), bypasses all 7 evaluated defenses |
+| [Self-hosted inference server attack surface (GGUF parsing, server UAFs, unauth APIs)](TRENDS.md#trends) | accelerating | [2026-12-04](https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145037) — vLLM CVE-2026-145037 (7.1): protection mechanism bypass allowing untrusted input; 0.32.0rc0–0.34.0 |
+| [Agentic prompt-injection & agent-subsystem attacks (tools, skills, memory, hooks)](TRENDS.md#trends) | accelerating | [2026-12-03](https://arxiv.org/abs/2612.04826) — OverReach: permitted MCP tool calls that reach beyond the grant; MCP gateways check name/args but backend resolves related objects → cross-user disclosure |
 | [AI model & pipeline supply-chain attacks (model hubs, diffusers, deployment artifacts)](TRENDS.md#trends) | accelerating | [2026-11-17](https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi) — Microsoft agent-framework PyPI compromise: .pth credential stealer; 2nd AI package attack after litellm |
-| [Self-hosted LLM front-end, gateway & RAG-UI app-layer advisories](TRENDS.md#trends) | emerging | [2026-11-08](https://github.com/advisories/GHSA-54m9-hhxp-c88f) — IBM Langflow CVE-2026-97677 (High 8.1): path traversal → arbitrary file read/write |
-| [Autonomous AI-agent offensive operations & LLMjacking campaigns (ARTEX, CyberStrikeAI)](TRENDS.md#trends) | emerging | [2026-11-13](https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex) — Elastic Security Labs: 5 AI attack frameworks analyzed; ARTEX attributed to Storm-0940; GTIG+Mandiant confirmed in IR |
+| [Self-hosted LLM front-end, gateway & RAG-UI app-layer advisories](TRENDS.md#trends) | emerging | [2026-12-03](https://github.com/advisories/GHSA-mh7g-pmw7-65vw) — IBM Langflow CVE-2026-128867 (High 8.8): MCP tool-call interface code exec via saved-flow instantiation before admin check; 1.0.0–1.13.0 |
+| [Autonomous AI-agent offensive operations & LLMjacking campaigns (ARTEX, CyberStrikeAI)](TRENDS.md#trends) | emerging | [2026-11-25](https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn) — Wiz: Intent IDs — ARTEX/Cairn numeric sub-goal counters leak into target artifacts; detection technique via pacing analysis |
 
 ## Tools & releases
 
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — b12843 (2026-11-28); security: ZDI RCE trio (CVE-2026-126974/126975/126976, Nov 18) + RPC CRITICAL (CVE-2026-137567, Nov 26); security floor: ≥b12659
-- **[Ollama](https://github.com/ollama/ollama)** — v0.40.19 (2026-11-26); security floor: ≥0.35.0 (CVE-2026-103663 path traversal)
-- **[vLLM](https://github.com/vllm-project/vllm)** — v0.34.0 (2026-11-16, extensible KV cache default); 7 new CVEs Nov 2026; security floor: ≥0.31.0 (CVE-2026-114053 code injection)
-- **[SGLang](https://github.com/sgl-project/sglang)** — 45+ GHSAs incl. 2 Critical; CVE-2026-127222 missing-auth LoRA endpoint (Nov 18)
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — b13004 (2026-12-05), v1.1.1 (2026-12-04, crash fixes); security: CVE-2026-137057 integer underflow (8.7, Nov 25) + RPC CRITICAL (CVE-2026-137567, 9.3, Nov 26); security floor: ≥b12659
+- **[Ollama](https://github.com/ollama/ollama)** — v0.40.21 (2026-12-04); security floor: ≥0.35.0 (CVE-2026-103663 path traversal)
+- **[vLLM](https://github.com/vllm-project/vllm)** — v0.34.0 (2026-11-16); CVE-2026-145037 protection bypass (7.1, Dec 4); security floor: ≥0.31.0 (CVE-2026-114053 code injection)
+- **[SGLang](https://github.com/sgl-project/sglang)** — 45+ GHSAs incl. 2 Critical; 2 new low-severity CVEs (Dec 1-4)
 - **[LocalAI](https://github.com/mudler/LocalAI)** — v4.12.1 (2026-10-23, security-only: SSRF hardening, redirect hop validation)
 - **[garak](https://github.com/NVIDIA/garak)** — v0.17.1 (2026-10-16)
 - **[promptfoo](https://github.com/promptfoo/promptfoo)** — 0.125.1 (2026-10-25); note: acquired by OpenAI (Mar 2026), open-source maintained
-- **[transformers](https://github.com/huggingface/transformers)** — v5.23.0 (2026-11-13, Inkling2 594B/17B-active, LFM3-VL, ExportedModel API, Jinja sandbox hardening in v5.22.2)
+- **[transformers](https://github.com/huggingface/transformers)** — v5.26.0 (2026-12-04, Qwen4, Atlas Gated DeltaNet, AMD Radeon AI Pro CI); v5.25.0 Flash Attention default dep
 - **[PyRIT](https://github.com/microsoft/PyRIT)** — v1.2.0 (2026-11-13); major: CoPyRIT GUI, GOAT/A2A/HackAPrompt targets, ASSERT scoring, Operations & Findings
-- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — v1.6.7 (2026-11-13): multi-device quantization fix, pipelined prefill; RTX 4070 Ti relevant
-- **[Unsloth](https://unsloth.ai)** — v0.1.924-beta (2026-11-24): Inkling 2 Mini fine-tuning at 50% less VRAM, 17.5 GB q4_k_m GGUF export, FlexAttention 15% faster on Ampere+; RTX 4070 Ti relevant
+- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — v1.7.0 (2026-12-04): improved dense prefill perf, Qwen4 support; v1.6.8 improved CPU offloading; RTX 4070 Ti relevant
+- **[Unsloth](https://unsloth.ai)** — v0.1.929-beta (2026-12-04): Qwen4-35B-A3B from 9.3 GB VRAM, FP8 fine-tuning on RTX 40-series, adamw_4bit_unsloth optimizer; v0.1.926 2x MoE offloading for <16 GB VRAM; RTX 4070 Ti relevant
 
 ## Worth studying
 
+- [PrismGuard: Stateful Runtime Protection for Tool-Using Agents](https://arxiv.org/abs/2612.06137) — arXiv (2026-12-03): drops attack success from 36.58% to 8.26% on AgentDojo, 138.7ms guard latency (5.2–115x faster than baselines); 89.41% benign utility. Practical defense for tool-using agents.
 - [Unsloth v0.1.924: Inkling 2 Mini fine-tuning at 50% less VRAM](https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta) — Unsloth (2026-11-24): LoRA/QLoRA on Kaggle 2×T4; 17.5 GB q4_k_m GGUF export; FlexAttention 15% faster on Ampere+. Directly relevant for RTX 4070 Ti fine-tuning.
 - [Elastic Security 9.6: 143 AI Detection Rules](https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp) — Elastic (2026-11-23): production rules for coding agents, MCP threats, secrets in prompts, model key theft, LLMjacking; System 1 PI classifiers; MITRE ATLAS mappings. First major security product operationalizing AI-agent defense.
 - [Look Here, Then Decide: Small Decision Models Find Memory-Safety Vulns at Scale on Commodity GPUs](https://arxiv.org/abs/2611.16565) — arXiv (2026-11-13): Intern-Decision-4B on GB10/RTX 4090 searched 4,000+ projects, confirmed 187 findings (12 critical); 9.8 decisions/sec on consumer GPU.
@@ -69,4 +70,4 @@ their significance. It tracks artifacts — it is not a runbook and stores no op
 payloads or jailbreak strings.
 
 ---
-[Ledger](TRENDS.md) · [Observation queue](TRENDS.md#observation_queue) · [Reports](reports/) · [Latest daily](reports/2026-11-06.md) · [Latest weekly](reports/weekly/2026-W48.md) · [Weekly reports](reports/weekly/) · [Source rotation log](logs/source_rotation.md) · [Calibration](logs/calibration.md)
+[Ledger](TRENDS.md) · [Observation queue](TRENDS.md#observation_queue) · [Reports](reports/) · [Latest daily](reports/2026-12-05.md) · [Latest weekly](reports/weekly/2026-W48.md) · [Weekly reports](reports/weekly/) · [Source rotation log](logs/source_rotation.md) · [Calibration](logs/calibration.md)
