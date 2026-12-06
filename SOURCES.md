@@ -16,7 +16,7 @@ Research / vendor security & AI-safety blogs (open the blog index, read new post
 - Trail of Bits blog — https://blog.trailofbits.com/ [verified 2026-10-25] (index opens)
 - Wiz blog (AI/cloud security research) — https://www.wiz.io/blog [verified 2026-10-25] (index opens; Wiz produced the LiteLLM-compromise evidence)
 - Sysdig Threat Research blog — https://www.sysdig.com/blog [verified 2026-11-01] (index opens; produced LMDeploy exploitation and ML-pickle-defense-bypass evidence)
-- Elastic Security Labs (AI-assisted threats) — https://www.elastic.co/security-labs [verified 2026-11-29] (produced 143 AI detection rules, prompt injection classifiers, MITRE ATLAS integration in 9.6 release Nov 23)
+- Elastic Security Labs (AI-assisted threats) — https://www.elastic.co/security-labs [verified 2026-11-29] (produced 143 AI detection rules, prompt injection classifiers, MITRE ATLAS integration in 9.6 release Nov 23). Also: topic page https://www.elastic.co/security-labs/topics/generative-ai [added W49] provides direct links to all AI-related posts.
 
 Tool repos & releases (check `<repo>/releases`):
 - llama.cpp — https://github.com/ggml-org/llama.cpp
