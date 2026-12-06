@@ -28,6 +28,10 @@ FULL CHECK; there is no "light pass". Separate CHECK from EXTRACT:
   produced zero evidence in 9+ weeks despite repeated attempts; retry at most once per
   month. Log `degraded (monthly retry)` and move on. Signal: 0 evidence across all three
   in W40–W48.
+  **Wiz blog URL discovery fallback (amended W49):** when the Wiz blog index shows a post
+  title but the constructed direct URL returns 404, attempt web search
+  `site:wiz.io/blog "<post title>"` to discover the correct slug before marking degraded.
+  Signal: W48 proposed, W49 healing confirmed (found correct slugs for 2/2 target posts).
 - **CVE / advisory watch** — new CVEs & advisories (NVD recent, GHSA, huntr) affecting the
   AI/ML stack: inference servers, model formats/deserialization, vector DBs, agent
   frameworks, MCP tooling; note whether a public PoC exists (link only).
