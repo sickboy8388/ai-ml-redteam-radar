@@ -174,3 +174,23 @@ logs/source_rotation.md
 - not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
 - amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
+
+## 2026-12-06 (weekly W49)
+- opened: NVD API keyword sweeps — llama.cpp (2 new CVEs Nov 29), vllm (4 new CVEs Nov 30-Dec 4), ollama (1 LaraDashboard SSRF Dec 4, not in-scope), sglang (2 new CVEs Dec 1-4). CVE detail pages not opened (NVD rendered Home only).
+- opened: GHSA search listings — langflow published:>2026-11-01 (29 new advisories Dec 3, all verified); vllm/ollama/sglang (no new reviewed advisories beyond NVD batch).
+- opened: Wiz blog index (10 new posts Nov 25-Dec 4) + 4 individual posts: "Agentic Attacks: In The Wild" (Nov 23, cited), "Intent IDs" (Nov 25, cited), "AIDR" (Dec 3, queued), blog index general.
+- opened: Elastic Security Labs topics/generative-ai (3 new Dec posts: AWS remediation, AI alert triage auto-close, detection tuning; AI alert triage post opened).
+- opened: Sysdig blog index + 2 posts: "ARTEX and the offensive tool powered by LLMjacking" (Nov 20, cited), "Claude Code leaks secrets on GitHub" (Nov 25, cited).
+- opened: tool repos — llama.cpp/releases (b13004-b13024 Dec 5-6, b13006 OOB fix), Ollama/releases (v0.40.20-v0.40.22-rc0), vLLM/releases (still v0.34.0), ExLlamaV3/releases (v1.6.8-v1.7.0), Unsloth/releases (v0.1.925-v0.1.929).
+- opened: arXiv papers — 2612.04847 (PI systemic vulnerability, Dec 3, cited), 2611.36552 (SCAN-MCP, Nov 26, queued).
+- opened: IBM support bulletin node/7297616 (Langflow 29 CVEs, Nov 20 bulletin, cited).
+- opened: FBI FLASH ic3.gov/csa/2026/261113.pdf (confirmed via secondary sources — BleepingComputer, The Record, BlackFog, OODA Loop).
+- opened: Anthropic research index — no new security posts since Nov 29.
+- opened: Trail of Bits blog — no new AI security posts since Nov 29.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (404), r/LocalLLaMA (degraded 13+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, community pulse, awesome-lists.
+- degraded: NVD CVE detail pages — rendered as "NVD - Home" (no content extracted; CVE data confirmed via API JSON).
+- degraded: arXiv cs.CR/2612 listing — 404.
+- degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
+- healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
+- amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
+- week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
