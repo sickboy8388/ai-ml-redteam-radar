@@ -174,3 +174,19 @@ logs/source_rotation.md
 - not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), Lakera, Trail of Bits, Sysdig, LocalAI releases, garak releases, promptfoo releases, ExLlamaV3 releases, transformers releases, PyRIT releases, huntr, GHSA keyword queries, arXiv cs.CL, arXiv cs.CR listings, community pulse, awesome-lists, ATLAS.
 - amendments applied: SGLang added to SOURCES.md tool-repo watch list; persistently-404 blogs downgraded to monthly retry in routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~12 sources.
+
+## 2026-12-06 (daily)
+- opened: tool repos & releases — llama.cpp/releases (b13004-b13024, Dec 5-6, b13006 OOB read fix), Ollama/releases (v0.40.20 Nov 28, v0.40.21 Dec 4, v0.40.22-rc0 Dec 5), vLLM/releases (still v0.34.0), LocalAI/releases (v5.0.0-5.2.0 Nov 18-Dec 5, major version jump), garak/releases (v0.18.0 Dec 4), ExLlamaV3/releases (v1.6.8-1.7.0 Dec 1-4), Unsloth/releases (v0.1.926-929 Nov 30-Dec 4), transformers/releases (v5.24.0-5.26.0 Nov 21-Dec 4), PyRIT/releases (v1.2.1 Nov 18, packaging fix), promptfoo/releases (still 0.125.1).
+- opened: GHSA search listings — vllm (174 total, CVE-2026-145037 High new Dec 4), ollama (79 total, no new this week), sglang (48 total, 2 new Low Dec 1-4), langflow (268 total, all new Dec 3 including 3 MCP-specific High).
+- opened: NVD API keyword sweeps — llama.cpp (4 results: 2 new Nov 29 CVEs in older versions), vllm (7 results: 4 new Nov 26-Dec 4 incl. CVE-2026-145037 High), ollama (2 results: both LaraDashboard not Ollama), sglang (2 results: CVE-2026-140260, CVE-2026-144771 both Low), lmdeploy (1 result: CVE-2026-137657 DoS Nov 26).
+- opened: arXiv cs.CR recent (Fri 4 Dec listing, 50/66 entries) — ≥15 on-axis papers; abstracts opened: 2612.04826 (OverReach MCP over-reach), 2612.05593 (PvP tool poisoning detection), 2612.06137 (PrismGuard stateful agent defense), 2612.06023 (SoK agent guardrails), 2612.04847 (PI systemic vulnerability), 2612.05202 (policy enforcement layer).
+- opened: individual GHSA advisories — GHSA-ghj5-7hx8-v4wp (vLLM CVE-2026-145037), GHSA-mh7g-pmw7-65vw (Langflow CVE-2026-128867 MCP tool-call), GHSA-8vgg-2v64-cxf3 (Langflow CVE-2026-128877 MCP SSRF), GHSA-8gmp-6939-qjw7 (Langflow CVE-2026-120068 unauth RCE).
+- opened: Wiz blog index + "Agentic Attacks: In The Wild" (Nov 23, correct slug found) + "Intent IDs" (Nov 25, correct slug found). Previously 404, now reachable.
+- opened: Elastic Security Labs index + "We caught the agent-framework PyPI compromise" (Nov 18).
+- opened: Anthropic research index — no new security posts since Nov 16.
+- opened: Trail of Bits blog — no new AI-security posts (Dec 1 Anthropic lattice post is crypto, not AI-sec).
+- web search (triage): MCP server security tool Dec 2026; LLM red team tool Dec 2026 — no new December tools found.
+- not opened this run: Microsoft AI Red Team, DeepMind, Sysdig, Lakera, huntr, arXiv cs.CL, arXiv cs.CR Nov 29-Dec 3 listings, r/LocalLLaMA, awesome-lists, ATLAS, SGLang individual Critical GHSA pages, Wiz AIDR/Green Agent Dec posts.
+- degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
+- degraded: OpenAI, Protect AI, HiddenLayer — not attempted (monthly retry per W48 amendment; next retry ~Dec 29).
+- degraded: MITRE ATLAS — not attempted (session scope).
