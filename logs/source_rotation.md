@@ -194,3 +194,19 @@ logs/source_rotation.md
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
+
+## 2026-12-08 (daily)
+- opened: tool repos & releases — llama.cpp/releases (b13050–b13069 Dec 7-8, 3 security-relevant fixes: b13059 OOB r/w, b13056 CUDA cumsum OOB, b13050 SYCL integer overflow), Ollama/releases (v0.40.22-rc0 Dec 5, no security fixes), vLLM/releases (still v0.34.0), ExLlamaV3/releases (v1.7.1 Dec 7, reduced VRAM overhead), Unsloth/releases (v0.1.930-beta Dec 7, GGUF int8 base LoRA 1.65x faster, 29% VRAM cut), transformers/releases (v5.25.0–v5.27.0, Hub kernels default True), SGLang/releases (v1.0.0 Dec 4, major security hardening: admin-api-key separation, credential scrubbing, cross-request data leak fix).
+- opened: NVD API keyword sweeps — llama.cpp (4 CVEs Nov 25-29, all known), vllm (7 CVEs Nov 26-Dec 4, all known), sglang (2 CVEs Dec 1-4, all known), ollama (2 LaraDashboard CVEs, not in-scope). No new CVEs since Dec 4.
+- opened: GHSA search listings — langflow published:>2026-12-01 (no new beyond Dec 3 batch), vllm published:>2026-12-04 (no new), ollama published:>2026-12-04 (no new), sglang published:>2026-12-01 (2 Low, both known).
+- opened: Wiz blog index (2 new posts Dec 7: Australia cyber resilience, AWS re:Invent — not on-axis for AI security).
+- opened: Sysdig blog index + "Who owns the AI" (Dec 7, governance/shadow-AI piece, not evidence-grade).
+- opened: Elastic Security Labs topics/generative-ai (no new posts since Dec 4).
+- opened: Anthropic research index (1 new Dec 7: coding agents social science study, not security).
+- opened: Trail of Bits blog (most recent Dec 1, lattice cryptography — not AI security).
+- web search: arXiv cs.CR December 2026 papers — no 2612.* papers surfaced via multiple queries.
+- web search: tool discovery (LLM red team, MCP security, prompt injection tools) — no new tools meeting star threshold.
+- web search: SGLang v1.0.0 security context — found CVE-2026-15977 (credential leak in /server_info, ≤0.5.15) which v1.0.0 addresses.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry not due), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CR/cs.CL listing (404), r/LocalLLaMA (degraded 14+ runs), garak releases, promptfoo releases, PyRIT releases, LocalAI releases, community pulse, awesome-lists.
+- degraded: arXiv cs.CR/2612 listing — still 404.
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
