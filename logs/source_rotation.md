@@ -193,4 +193,21 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
+
+## 2026-12-09 (daily)
+- opened: tool repos — llama.cpp/releases (b13085-b13098, Dec 9; b13095 RPC crash fix), Ollama/releases (v0.40.22-rc1 Dec 5 pre-release), vLLM/releases (v0.35.0 Dec 8, 24 security PRs), SGLang/releases (v1.0.0 Dec 4, admin key separation), ExLlamaV3/releases (v1.7.1 Dec 7), Unsloth/releases (v0.1.930-v0.1.931 Dec 7-8).
+- opened: NVD API keyword sweeps — llama.cpp (4 results, all Nov 25-29, within prior batch), vllm (7 results, Nov 26-Dec 4, within prior batch), sglang (2 results, Dec 1-4, within prior batch), ollama (2 results, LaraDashboard only, out of scope). No new CVEs since Dec 4.
+- opened: GHSA search listings — langflow published:>2026-12-03 (268 results, all Dec 3 batch, no new).
+- opened: Wiz blog index (3 new posts Dec 7-8) — "What Autonomous Offensive Testing Reveals" (Dec 8, direct URL 404, slug mismatch); Red Agent POV Series (Jun 17, product marketing).
+- opened: Sysdig blog (3 new posts Dec 7-8) — "What AI agents don't log" (Dec 8, opened, concrete data: 82% credential reads unlogged).
+- opened: Elastic Security Labs topics/generative-ai — 1 new post Dec 8 (ML threat detection integrations, 60 rules).
+- opened: Trail of Bits blog — 1 new post Dec 8 (patching playbook, tagged AI, general).
+- opened: Anthropic research — no new security posts after Dec 5.
+- opened: arXiv cs.CR recent listing — 18+ on-axis papers from Dec 7-8 listings; abstracts opened: 2612.13071 (importance-matrix attack on llama.cpp), 2612.11607 (agentic offensive frameworks timeline), 2612.13458 (unauthorized LLM agent HPC), 2612.12436 (SRGuard PI defense).
+- degraded: arXiv cs.CR/2612 listing page — 404 (used /recent instead).
+- degraded: Wiz "autonomous offensive testing" Dec 8 post — direct URL 404 (slug mismatch, web search returned only Red Agent POV product pages).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- degraded: MITRE ATLAS — not attempted (session scope).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, LocalAI releases, garak releases, promptfoo releases, transformers releases, PyRIT releases, arXiv cs.CL, community pulse, awesome-lists.
+- week coverage: first daily of W50 (last daily was 2026-11-06, 33 days ago).
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
