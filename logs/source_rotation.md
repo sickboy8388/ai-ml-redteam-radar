@@ -193,4 +193,22 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 13+ consecutive runs).
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
+
+## 2026-12-10 (daily)
+- opened: NVD API keyword sweeps — ollama (2 CVEs: CVE-2026-137543 Nov 26, CVE-2026-145073 Dec 4 LaraDashboard SSRF), llama.cpp (3 CVEs, all previously known), vllm (7 CVEs, all previously known), sglang (4 CVEs: 2 known + 2 NEW Dec 9: CVE-2026-149106 OOB token DoS, CVE-2026-149140 multi-item delimiter DoS), lmdeploy (5 CVEs: 1 known + 4 NEW Dec 8: CVE-2026-147268/147269/147270/147271 video/image/URL DoS + file disclosure), "LM Studio" (0 new).
+- opened: NVD CVE detail pages — CVE-2026-149106, CVE-2026-149140, CVE-2026-145073, CVE-2026-147268, CVE-2026-147269, CVE-2026-147270, CVE-2026-147271 (all via API JSON; detail pages render as "NVD - Home" per known degradation).
+- opened: GHSA search listings — llama.cpp/ollama/vllm/sglang published:>2026-12-04 (no new reviewed advisories), langflow published:>2026-12-03 (no new advisories beyond Dec 3 batch).
+- opened: Wiz blog index + "AI Offensive Security Report" post (Dec 8, cited/queued).
+- opened: Sysdig blog index + "What AI agents don't log" post (Dec 8, study_shelf).
+- opened: Elastic Security Labs topics/generative-ai (1 new post: ML threat detection Dec 8, not directly AI-agent focused).
+- opened: Anthropic research index — no new security posts since Nov 29.
+- opened: Trail of Bits blog — 1 new post (patching playbook Dec 8, not AI-security focused).
+- opened: AWS/aboutamazon.com MadPot AI threat intelligence post (Dec 3, cited as evidence in agentic-offensive-ops-001).
+- opened: tool repos — llama.cpp/releases (b13104-b13132 Dec 9), Ollama/releases (v0.40.22-rc1 Dec 5), vLLM/releases (v0.35.0 Dec 8), ExLlamaV3/releases (v1.7.1-v1.7.2 Dec 7-9), Unsloth/releases (v0.1.930-v0.1.931 Dec 7-8).
+- opened: arXiv papers via AgentSafety-Papers tracker — 16+ on-axis Dec 7-9 papers identified; 2612.14246 (BadCarrier, cited), 2612.10582 (charset smuggling, queued), 2612.14080 (GAIT, queued) opened individually.
+- degraded: NVD CVE detail pages — rendered as "NVD - Home" (CVE data confirmed via API JSON).
+- degraded: arXiv cs.CR listing page — not attempted (404 at W49).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, LocalAI releases, garak releases, promptfoo releases, PyRIT releases, transformers releases, community pulse, awesome-lists.
+- rotation: Wiz + Sysdig + Elastic + Trail of Bits + Anthropic all opened (5 of 10 vendor blogs). Next run should open Microsoft AI Red Team + DeepMind + Lakera (rotation due).
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
