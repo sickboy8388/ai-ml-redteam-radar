@@ -194,3 +194,20 @@ logs/source_rotation.md
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
+
+## 2026-12-11 (daily)
+- opened: NVD API keyword sweeps — llama.cpp (9 new ZDI CVEs Dec 10), vllm (1 new CVE Dec 10), sglang (3 new CVEs Dec 9-10), lmdeploy (4 new CVEs Dec 8), ollama (0 new in-scope), "LM Studio" (0 new).
+- opened: GHSA search — langflow (no new beyond Dec 3), vllm (CVE-2026-149677), ollama (no new), sglang (3 new DoS CVEs).
+- opened: Wiz blog index + 2 posts: AI Offensive Security Report (Dec 8), Dev Companion (Dec 10).
+- opened: Sysdig blog index + 1 post: "What AI agents don't log" (Dec 8).
+- opened: Elastic Security Labs index (4 Dec articles; no new AI-security primary).
+- opened: Trail of Bits blog (2 posts; 0 AI-security).
+- opened: Anthropic blog (5 posts; 0 security-primary).
+- opened: CISA bulletin (Dec 1): "Defending Against Malicious Use of Agentic Offensive Frameworks."
+- opened: NCSC-UK blog (Nov 24): "Familiar weaknesses, exploited faster."
+- opened: tool repos — llama.cpp/releases (b13122-b13171, Dec 9-11), Ollama/releases (still v0.40.22), vLLM/releases (v0.35.0, Dec 8), SGLang/releases (v1.0.0, Dec 4), Unsloth/releases (v0.1.930-932, Dec 7-10), ExLlamaV3/releases (v1.7.1-v1.7.2, Dec 7-9), garak/releases (v0.18.0, Dec 4), promptfoo/releases (v0.127.0, Dec 2), transformers/releases (v5.27.0, Dec 7).
+- degraded: arXiv cs.CR/2612 listing — 404 (persistent).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ runs).
+- degraded (monthly retry): OpenAI, Protect AI, HiddenLayer.
+- not opened this run: DeepMind, Lakera, Microsoft AI Red Team (404), huntr, arXiv cs.CL, ATLAS, awesome-lists.
+- NOTE: First daily sweep in 11+ weeks (scheduler outage healing).
