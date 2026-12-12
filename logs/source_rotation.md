@@ -194,3 +194,21 @@ logs/source_rotation.md
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
+
+## 2026-12-12 (daily)
+- opened: tool repos — llama.cpp/releases (b13122-b13171, Dec 9-11, b13170 RPC crash fix), Ollama/releases (v0.40.22 crash fix), vLLM/releases (v0.35.0 Dec 8, 24 security PRs incl. auth bypass fix), vLLM/releases/tag/v0.35.0 (security section detail), SGLang/releases (v1.0.0 Dec 4, security hardening), ExLlamaV3/releases (v1.7.1-1.7.2 Dec 7-9), Unsloth/releases (v0.1.930-0.1.933 Dec 7-11), garak/releases (v0.18.0 Dec 4, AgentBreaker docs).
+- opened: NVD API keyword sweeps — llama.cpp (11 results: 9 new Dec 10 ZDI CVEs CVE-2026-131828 through CVE-2026-131837 + 2 from Nov 29), vllm (4 results: 3 from Dec 4 + CVE-2026-149677 Dec 10), sglang (5 results: 2 from Dec 1-4 + 3 new Dec 9-10 CVE-2026-149106/149140/149693), ollama (1 result: LaraDashboard SSRF, not in-scope), "LM Studio" (0 results).
+- opened: GHSA search listings — vllm published:>2026-12-01 (4 advisories: 1 new Dec 10 CVE-2026-149677 Moderate + 3 from Dec 4), langflow published:>2026-12-01 (25 advisories all from Dec 3 batch, no new), ollama published:>2026-12-01 (0 Ollama-specific), sglang published:>2026-11-01 (6 advisories: 3 new Dec 9-10), open-webui published:>2026-12-01 (1 new: CVE-2026-140117 Moderate Dec 10).
+- opened: Wiz blog index (8 new posts Dec 7-11) + 3 individual posts via web search URL discovery: "ai-offensive-security-report-key-takeaways" (Dec 8, cited), "introducing-wiz-dev-companion" (Dec 10, queued), "ghostapproval-a-trust-boundary-gap-in-ai-coding-assistants" (Jul 8, old).
+- opened: Sysdig blog index (3 AI posts Dec 7-8) + "what-ai-agents-dont-log" (Dec 8, cited).
+- opened: Elastic Security Labs topics/generative-ai (1 new: ML threat detection Dec 8, not on-axis).
+- opened: Trail of Bits blog (1 post Dec 8: patching playbook, not on-axis).
+- opened: Anthropic research index (1 new: political economy of multi-agent governance Dec 9, not security-on-axis).
+- opened: arXiv papers via web search — 2612.12039 (selection biases in attack agents, Dec 7, queued), 2612.09306 (livelock, Dec 6, queued), 2612.11607 (agentic offensive timeline, Dec 7, queued).
+- opened: Red Hat garak AgentBreaker article (Dec 2, routed to study_shelf via garak v0.18.0).
+- web search (triage): arXiv cs.CR December 2026, GitHub new LLM red team tools, vLLM v0.35.0 security fixes, r/LocalLLaMA Qwen4 consumer GPU, Wiz blog URL discovery ×3.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry per amendment), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing (404), LocalAI releases, promptfoo releases, PyRIT releases, transformers releases, community pulse (r/LocalLLaMA degraded 14+ runs, r/netsec not attempted), awesome-lists.
+- degraded: Wiz blog direct URLs for Supply Chain Gateway and Dev Companion — slug mismatch; found via web search but blog index titles don't match constructed slugs (W49 Wiz URL fallback amendment applied).
+- degraded: arXiv cs.CR/2612 listing — 404 (same as W49).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- run coverage: opened ~18 primary sources (NVD ×5, GHSA ×5, tool repos ×8, Wiz ×4, Sysdig ×2, Elastic ×1, Trail of Bits ×1, Anthropic ×1, arXiv ×3, Red Hat ×1).
