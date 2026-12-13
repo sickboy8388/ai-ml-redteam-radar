@@ -194,3 +194,19 @@ logs/source_rotation.md
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
+
+## 2026-12-13 (weekly W50)
+- opened: NVD API keyword sweeps — llama.cpp (9 new CVEs Dec 10, ZDI batch: RCE/DoS via GGUF/IQ1_S/IQ4_NL/etc), vllm (1 new CVE Dec 10, resource limit bypass), sglang (4 new CVEs Dec 9-12: DoS + missing auth), ollama (0 new).
+- opened: tool repos — llama.cpp/releases (b13122-b13171, Dec 9-11), Ollama/releases (v0.40.22 Dec 5), vLLM/releases (v0.35.0 Dec 8, 24 security PRs), ExLlamaV3/releases (v1.7.1-v1.7.3 Dec 7-12), Unsloth/releases (v0.1.930-v0.1.934 Dec 7-12), SGLang/releases (v1.0.0 Dec 4).
+- opened: Elastic Security Labs index — ML threat detection (Dec 8), SOC AI triage (Dec 3).
+- opened: GTIG/Mandiant blog — ARTEX comprehensive analysis (Oct 30, now cited in agentic-offensive-ops-001).
+- opened: CSA AI Safety Initiative — ARTEX statistics (Nov 16, promoted from observation_queue to evidence).
+- opened: Sophos X-Ops blog — ARTEX/AI-driven IPS evasion post (undated, queued).
+- opened: Salesforce AI security blog — ARTEX framework analysis (Nov 12, queued).
+- opened: Anthropic research index — no new AI-security posts since Dec 6.
+- opened: Trail of Bits blog — no new AI-security posts since Dec 6.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (still 404), r/LocalLLaMA (degraded 14+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, community pulse, awesome-lists.
+- degraded: arXiv cs.CR/2612 listing — 404 (2nd consecutive week).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
+- week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
