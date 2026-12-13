@@ -15,7 +15,9 @@ Research / vendor security & AI-safety blogs (open the blog index, read new post
 - Lakera blog — https://www.lakera.ai/blog [index opens 2026-11-08] (mostly undated posts; low yield)
 - Trail of Bits blog — https://blog.trailofbits.com/ [verified 2026-10-25] (index opens)
 - Wiz blog (AI/cloud security research) — https://www.wiz.io/blog [verified 2026-10-25] (index opens; Wiz produced the LiteLLM-compromise evidence)
-- Sysdig Threat Research blog — https://www.sysdig.com/blog [verified 2026-11-01] (index opens; produced LMDeploy exploitation and ML-pickle-defense-bypass evidence)
+- Sysdig Threat Research blog — https://www.sysdig.com/blog [verified 2026-12-13] (must-open evidence producer; LMDeploy exploitation, ML-pickle-defense-bypass, ARTEX/VAPT, Claude Code secrets leak; cited 4 consecutive weeks W46-W49)
+- Google Threat Intelligence Group (GTIG) / Mandiant — https://cloud.google.com/blog/topics/threat-intelligence/ [verified 2026-12-13] (produced comprehensive ARTEX/agentic-offensive analysis; UNC7228 tracking)
+- Cloud Security Alliance AI Safety Initiative — https://labs.cloudsecurityalliance.org/research/ [verified 2026-12-13] (ARTEX statistics, framework analysis)
 - Elastic Security Labs (AI-assisted threats) — https://www.elastic.co/security-labs [verified 2026-11-29] (produced 143 AI detection rules, prompt injection classifiers, MITRE ATLAS integration in 9.6 release Nov 23). Also: topic page https://www.elastic.co/security-labs/topics/generative-ai [added W49] provides direct links to all AI-related posts.
 
 Tool repos & releases (check `<repo>/releases`):
