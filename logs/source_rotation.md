@@ -194,3 +194,21 @@ logs/source_rotation.md
 - healed: Wiz blog direct URLs — web search discovered correct slugs for Nov 23 and Nov 25 posts.
 - amendments applied: W48 proposed Wiz URL fallback validated (healing confirms signal); W48 proposed Elastic topic page added.
 - week coverage: 0/7 dailies ran (scheduler outage persists); weekly opened ~16 sources.
+
+## 2026-12-13 (daily — first daily since 2026-11-06, 37-day gap)
+- opened: NVD API keyword sweeps — llama.cpp (9 new CVEs, incl. 9-CVE ZDI batch Dec 10: CVE-2026-131828–131837), vllm (1 new CVE-2026-149677 Dec 10), sglang (4 new CVEs Dec 9–12 incl. CVE-2026-150648 missing auth), lmdeploy (4 new CVEs Dec 8: CVE-2026-147268–147271), ollama (1 out-of-scope LaraDashboard), "LM Studio" (0 new).
+- opened: GHSA search listings — vllm published:>2026-12-06 (1 new: GHSA-pfp4-fr22-mqm5), sglang published:>2026-12-06 (4 new), open-webui published:>2026-12-06 (1 new: GHSA-vmv4-587g-282m), type:reviewed pip published:>2026-12-06 (4 AI-related: braintrust, hermes-agent, open-webui, ray).
+- opened: NVD CVE detail pages (via API JSON) — CVE-2026-131828 (llama.cpp GGUF integer overflow RCE), CVE-2026-131837 (llama.cpp server UAF RCE no auth).
+- opened: GHSA-qmmw-c72p-pcmh (SGLang CVE-2026-150648 missing auth in Mori backend).
+- opened: tool repos — llama.cpp/releases (b13122–b13171, Dec 9–11; b13170 RPC crash fix), Ollama/releases (v0.40.22 Dec 5), vLLM/releases (v0.35.0 Dec 8, 24 security PRs), ExLlamaV3/releases (v1.7.1–v1.7.3), Unsloth/releases (v0.1.930–v0.1.934), SGLang/releases (v1.0.0 Dec 4).
+- opened: Wiz blog index + 3 individual posts: ai-offensive-security-report-key-takeaways (Dec 8), introducing-wiz-dev-companion (Dec 10), introducing-wiz-supply-chain-gateway (Dec 11).
+- opened: Sysdig blog index + 1 post: what-ai-agents-dont-log (Dec 8).
+- opened: Elastic Security Labs topics/generative-ai — 1 new post Dec 8 (ML threat detection).
+- opened: Anthropic research index — no new security posts since Dec 6.
+- opened: Trail of Bits blog — 2 new posts (patching playbook Dec 8, orjson vulns Dec 10; neither directly AI-security).
+- opened: arXiv abs/2612.02513 (MCP forensic visibility, Nov 30).
+- degraded: arXiv cs.CR/2612 listing — 404 (same as W49).
+- degraded: NVD CVE detail pages — rendered as "NVD - Home" (workaround: API JSON).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page, garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, community pulse (r/LocalLLaMA, r/netsec, HN), awesome-lists.
+- day coverage: first daily in 37 days; opened ~25 sources.
