@@ -35,6 +35,11 @@ FULL CHECK; there is no "light pass". Separate CHECK from EXTRACT:
 - **CVE / advisory watch** — new CVEs & advisories (NVD recent, GHSA, huntr) affecting the
   AI/ML stack: inference servers, model formats/deserialization, vector DBs, agent
   frameworks, MCP tooling; note whether a public PoC exists (link only).
+  **Government advisory check (amended W50):** check FBI IC3 (ic3.gov/csa/) and CISA
+  (cisa.gov/news-events/cybersecurity-advisories) for AI/ML-related advisories via web
+  search `site:ic3.gov OR site:cisa.gov AI agent LLM`. Government advisories are primary
+  sources carrying high evidentiary weight. Signal: FBI FLASH-20261113-001 was the strongest
+  single evidence in W49 but the daily routine had no sweep lane for government advisories.
   **NVD keyword sweep (amended W46):** run NVD API keyword searches for `ollama`, `llama.cpp`,
   `vllm`, `lmdeploy`, `"LM Studio"`, `sglang` with `pubStartDate`/`pubEndDate` covering
   last 14 days; sleep ~6s between calls to respect rate limits. NVD surfaced 5+ CVEs that
