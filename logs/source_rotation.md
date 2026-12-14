@@ -210,3 +210,20 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-14 (daily — first daily run since 2026-11-06, 38-day gap)
+- opened: NVD API keyword sweeps — llama.cpp (9 known Dec 10 CVEs), vllm (4 known), sglang (6 known), ollama (1 LaraDashboard, out-of-scope), lmdeploy (4 NEW CVEs Dec 8: CVE-2026-147268/147269/147270/147271, all HIGH/MEDIUM resource exhaustion + file disclosure).
+- opened: GHSA search listings — vllm published:>2026-12-12 (no new), ollama (no new), langflow (no new after Dec 3), sglang (no new after Dec 12).
+- opened: Wiz blog index — 5 recent posts (Dec 9-11); "Wiz Dev Companion" (Dec 10, coding agent security) opened, queued.
+- opened: Sysdig blog — "What AI agents don't log" (Dec 8) opened, routed to study_shelf.
+- opened: Elastic Security Labs index — "36 hours, no isolation: Automating containment for agentic attacks" (Dec 11) opened, routed to agentic-offensive-ops-001 evidence.
+- opened: CISA advisory "Defending Against Malicious Use of Agentic Offensive Frameworks" (Dec 1, via GovDelivery bulletin 434989d) — primary government advisory, routed to agentic-offensive-ops-001 evidence.
+- opened: Anthropic research index — no new security posts after Dec 8.
+- opened: Trail of Bits blog — no new AI security posts after Dec 8.
+- opened: tool repos — llama.cpp/releases (still b13171 Dec 11), Ollama/releases (still v0.40.22 Dec 5), ExLlamaV3/releases (v1.7.4 Dec 13, multi-GPU sysmem fix + hot-token pool), Unsloth/releases (still v0.1.934 Dec 12).
+- degraded: Microsoft AI Red Team blog — 404.
+- degraded: arXiv cs.CR listing page — still 404 (3+ weeks); web search returned no December 2026 papers.
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- not opened this run: DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, LocalAI releases, garak releases, promptfoo releases, PyRIT releases, transformers releases, community pulse (direct), awesome-lists.
+- government advisory check: CISA AOF advisory (Dec 1) discovered via web search (ic3.gov/cisa.gov query per W50 amendment); opened via GovDelivery.
+- rotation note: must-open blogs (Wiz, Sysdig, Elastic, Trail of Bits, Anthropic) all opened. Rotating 3: none additional this run (blogs not opened: Microsoft 404, DeepMind, Lakera, CSA, GTIG/Mandiant — all opened in W50 weekly yesterday).
