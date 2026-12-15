@@ -210,3 +210,22 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-15 (daily — FIRST DAILY since 2026-11-06)
+- opened: NVD API keyword sweeps — llama.cpp (9 CVEs, all Dec 10 batch, no new since W50), vllm (7 CVEs Dec 2026: 4 existing + 3 new Dec 14: CVE-2026-151245 int overflow MEDIUM, CVE-2026-151506 ReDoS MODERATE, CVE-2026-151508 MRV1 DoS HIGH), sglang (7 CVEs Dec 2026: 6 existing + 1 new Dec 14: CVE-2026-126021 unsafe pickle deserialization), ollama (1 LaraDashboard, out of scope).
+- opened: GHSA search listings — vllm published:>2026-12-10 (3 new Dec 14), sglang published:>2026-12-10 (1 new Dec 14: CVE-2026-126021), open-webui published:>2026-12-01 (1 new Dec 10: CVE-2026-140117 Moderate CSRF-like), langflow (no new since Dec 3).
+- opened: tool repos — llama.cpp/releases (b13263-b13304, Dec 14-15, no security fixes), Ollama/releases (v0.40.23-rc0 Dec 14), vLLM/releases (still v0.35.0), SGLang/releases (still v1.0.0), ExLlamaV3/releases (v1.7.4 Dec 13, QSA/DSA multi-GPU fix), Unsloth/releases (still v0.1.934-beta).
+- opened: CISA advisory "Defending Against Malicious Use of Agentic Offensive Frameworks" (Nov 30, via govdelivery.com + cisa.gov direct URL): multinational joint product naming ARTEX/Cairn/PentAGI/HexStrike/CyberStrikeAI. FIRST TIME OPENED — missed by all prior runs (government advisory check amendment applied only in W50).
+- opened: Microsoft Security Blog "ARTEX abuse expands as cybercriminals target financial sector" (Nov 6): Storm-3358 targeting finance. FIRST TIME OPENED — Microsoft AI Red Team blog was persistently degraded (404) in prior runs.
+- opened: Wiz blog index (14 Dec 2026 posts) + 3 individual posts: Autonomous Offensive Testing report (Dec 8, vendor telemetry), Supply Chain Gateway (Dec 11, inline package blocking), Dev Companion (Dec 10, coding agent security hooks). Supply Chain Gateway and Dev Companion returned 404 on direct URLs; content extracted via web search URL discovery.
+- opened: Sysdig blog index + "What AI agents don't log" (Dec 8): 82% credential reads unlogged.
+- opened: Elastic Security Labs topics/generative-ai — ML threat detection (Dec 8), no new since W50.
+- opened: Trail of Bits blog — patching playbook (Dec 8, AI-tagged but not on-axis).
+- opened: Anthropic research index — no new security posts since Dec 6.
+- opened: arXiv papers — 2612.12436 (SRGuard IPI defense, Dec 8, cited in study_shelf), 2612.02318 (AETHON pre-inference PI defense, Dec 1, 69% FPR — weak).
+- healed: Microsoft AI Red Team blog — Nov 6 post opened successfully (prior runs: persistent 404).
+- degraded: Wiz Supply Chain Gateway and Dev Companion direct URLs — 404 (content extracted via search).
+- degraded: arXiv cs.CR/2612 listing — 404 (3rd consecutive week; papers found via web search).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- not opened this run: DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, LocalAI releases, garak releases, promptfoo releases, PyRIT releases, transformers releases, community pulse, awesome-lists.
+- daily coverage: ~18 sources opened; CISA advisory + Microsoft blog discovered (both pre-dating W50 weekly). First daily in 12+ weeks.
