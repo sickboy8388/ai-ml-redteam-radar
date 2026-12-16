@@ -210,3 +210,21 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-16 (daily — first daily since 2026-11-06, 40-day gap)
+- opened: NVD API keyword sweeps — llama.cpp (9 CVEs Dec 10, all previously captured), vllm (7 CVEs: 4 prior + 3 NEW Dec 14: CVE-2026-151506 ReDoS, CVE-2026-151508 speculative-token DoS HIGH, CVE-2026-151245 CPU MoE int overflow), sglang (6 CVEs: 5 prior + 1 NEW Dec 14: CVE-2026-126021 pickle deser), ollama (2: LaraDashboard/AudioMuse SSRF, not in-scope), "LM Studio" (5 NEW Dec 9: CVE-2026-133995 MCP RCE CRITICAL + 4 more ZDI), lmdeploy (4 NEW Dec 8: resource exhaust ×3 + file disclosure).
+- opened: tool repos — llama.cpp/releases (b13345-b13361 Dec 15-16, b13350 stale-graph fix), Ollama/releases (v0.40.23-rc2 Dec 14), vLLM/releases (still v0.35.0), SGLang/releases (still v1.0.0), ExLlamaV3/releases (v1.7.4 Dec 13), Unsloth/releases (v0.1.935-beta Dec 15).
+- opened: CISA govdelivery bulletin 434989d — "Defending Against Malicious Use of Agentic Offensive Frameworks" (Dec 1, joint Canadian CC). Cited in agentic-offensive-ops-001 evidence.
+- opened: Wiz blog index (2 new posts Dec 14-15: NemesIIS, ZeroDay.Cloud results); ZeroDay.Cloud direct URL 404'd.
+- opened: Sysdig blog index — no new posts after Dec 12.
+- opened: Elastic Security Labs topics/generative-ai — no new AI posts after Dec 12.
+- opened: Trail of Bits blog — no new posts after Dec 12.
+- opened: Anthropic research index — 3 new posts Dec 15 (scaling agents, Economic Index ×2); none security-related.
+- opened: GHSA search — open-webui (CVE-2026-140117 Dec 10, Moderate CSRF, queued), langflow (no new after Dec 3).
+- opened: CISA advisories page — no new AI advisories after Dec 12.
+- opened: arXiv 2612.09713 (Eggshell agent attack benchmark, Dec 6, queued).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry per W48), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CR listing page, arXiv cs.CL, r/LocalLLaMA (degraded 15+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, community pulse direct, awesome-lists.
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- degraded: Wiz ZeroDay.Cloud 2026 direct URL — 404 (slug unknown).
+- rotating vendor blogs opened: Wiz (always), Sysdig (always), Elastic (always), Trail of Bits (always), Anthropic (always). Rotation due next: Microsoft AI Red Team, DeepMind, Lakera.
+- NVD coverage gap noted: W50 weekly missed "LM Studio" and "lmdeploy" keyword sweeps → 9 CVEs discovered this daily run.
