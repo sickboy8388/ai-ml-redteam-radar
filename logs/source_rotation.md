@@ -209,4 +209,21 @@ logs/source_rotation.md
 - degraded: arXiv cs.CR/2612 listing — 404 (2nd consecutive week).
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
+
+## 2026-12-17 (daily — first daily since 2026-11-06)
+- opened: NVD API keyword sweeps — llama.cpp (9 CVEs Dec 10, all previously tracked), vllm (8 CVEs: 4 previously tracked Dec 4-10, 4 NEW Dec 14-16: CVE-2026-151506 ReDoS, CVE-2026-151508 MRV1 DoS, CVE-2026-151245 int overflow CPU MoE, CVE-2026-154355 2nd ReDoS), sglang (6 CVEs: 5 previously tracked, 1 NEW Dec 14: CVE-2026-126021 pickle RCE RIFE interpolator), ollama (2 third-party, not Ollama core).
+- opened: GHSA search listings — vllm published:>2026-12-03 (2 new: CVE-2026-59719 High image memory exhaustion, CVE-2026-59718 Moderate tokenizer consumption; both Dec 16). langflow published:>2026-12-03 (no new beyond Dec 3 batch).
+- opened: tool repos — llama.cpp/releases (v1.2.0 Dec 16, b13400-b13409 Dec 17), Ollama/releases (v0.40.23 Dec 14), vLLM/releases (still v0.35.0), SGLang/releases (still v1.0.0), ExLlamaV3/releases (v1.7.4 Dec 13), Unsloth/releases (v0.1.935 Dec 15).
+- opened: CISA GovDelivery bulletin 434989d — "Defending Against Malicious Use of Agentic Offensive Frameworks" (Dec 1); names ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI; "numerous" federal/SLTT/CI incidents. Cited as evidence.
+- opened: Wiz blog index (Dec 7-16) + Wiz AI Offensive Security Report key-takeaways post (Dec 8): autonomous testing finds Critical in 36% of environments within 1 hour. Queued.
+- opened: Sysdig blog index + "What AI agents don't log" (Dec 8, Crystal Morin): agent logs miss 82% of credential reads; kernel logs 2.6M processes vs 374K tool calls. In notes.
+- opened: Elastic Security Labs index + 3 posts: CVE-2026-142134 AWS HealthOmics MCP code execution (Dec 14, cited), agentic attack endpoint telemetry (Dec 11, queued), MCP tools attack/defense recommendations (Sep 2025, context only).
+- opened: Elastic "Living off the coding agent" (Aug 2026): Claude Code as parent for tunnel/persistence abuse. Queued.
+- government advisory check: CISA AOF advisory found and cited; no new FBI IC3 advisories beyond the Nov 13 FLASH.
+- 1b engineering-stack check: llama.cpp v1.2.0 (service mode, MoE cache), ExLlamaV3 v1.7.4 (multi-GPU sysmem offload), Unsloth v0.1.935 (DeepSeek-V4.1-Flash-1214). No new quant formats or consumer-GPU breakthroughs.
+- not opened this run: Microsoft AI Red Team, DeepMind, Anthropic (blog), OpenAI (monthly retry per W48), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, Trail of Bits, huntr, ATLAS, arXiv cs.CR listing (still 404), arXiv cs.CL, LocalAI releases, garak releases, promptfoo releases, PyRIT releases, transformers releases, r/LocalLLaMA (degraded 15+ runs), community pulse (HN), awesome-lists.
+- degraded: arXiv cs.CR/2612 listing — 404 (3rd consecutive access attempt).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- degraded: Wiz blog direct slugs for "Break the Identity Chain" (Dec 16) — 404 on guessed slug; queued for slug discovery.
+- web access: full — NVD API, GHSA, GitHub releases, Wiz, Sysdig, Elastic, CISA GovDelivery all responded.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
