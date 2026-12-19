@@ -210,3 +210,21 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-19 (daily)
+- opened: NVD API keyword sweeps — llama.cpp (10 results Dec 6-19: 9 previously known Dec 10 batch + 1 NEW CVE-2026-155920 Dec 18 CRITICAL 9.3 ggml-rpc OOB r/w), vllm (5 results: 1 known + 4 new Dec 14-16), sglang (5 results: 4 known + 1 new Dec 14 CVE-2026-126021 unsafe torch.load). CVE detail page opened for CVE-2026-155920 (full description + CVSS confirmed).
+- opened: GHSA search listings — langflow published:>2026-12-01 (25 new advisories Dec 17, all IBM, 15 High + 4 Moderate; 1.0.0–1.13.4), vllm published:>2026-12-01 (6 new Dec 14-16: 2 High, 4 Moderate), ollama published:>2026-12-01 (0 new Ollama advisories), sglang published:>2026-12-01 (1 new Dec 14).
+- opened: tool repos — llama.cpp/releases (b13432-b13494, Dec 17-19, no security fixes), Ollama/releases (v0.40.23-24 Dec 14-17), vLLM/releases (still v0.35.0), SGLang/releases (still v1.0.0), ExLlamaV3/releases (v1.7.4 Dec 13), Unsloth/releases (v0.1.934-v0.1.937 Dec 12-18).
+- opened: Wiz blog index (10 new posts Dec 10-17) + "Defending Against AI-Powered Attacks" (Dec 17, vendor recap with 44-platform stat, queued).
+- opened: Sysdig blog index + "Why your coding agent looks like a C2 implant" (Dec 18, cited in study_shelf).
+- opened: Elastic Security Labs topics/generative-ai — no new posts since Dec 8.
+- opened: Trail of Bits blog — no new AI posts since Dec 10.
+- opened: CISA advisory "Defending Against Malicious Use of Agentic Offensive Frameworks" (Dec 1, via govdelivery.com; cited in agentic-offensive-ops-001 evidence).
+- opened: arXiv papers via web search — 2612.05593 (PvP tool poisoning defense, Dec 3, abstract opened), 2612.02513 (MCP forensic visibility, Nov 30, abstract opened), 2612.07057 (LLM backdooring, abstract found via search, queued).
+- opened: Anthropic research index — no new security posts.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CR/cs.CL listing pages, r/LocalLLaMA (degraded 15+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, community pulse, awesome-lists.
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- degraded: arXiv cs.CR listing page — not attempted (404 since W49).
+- government advisory check: CISA AOF advisory (Dec 1) opened; no new FBI IC3 advisories found via web search.
+- 1b engineering-stack check: Unsloth v0.1.935-937 (DeepSeek-V4.1-Flash, Qwen4 48K on 8-10GB), ExLlamaV3 v1.7.4 (multi-GPU offload), Ollama v0.40.24 (MolmoWeb2 browser agent). All routed to study_shelf or notes.
+- daily coverage: ~18 sources opened; this is the first daily run since 2026-11-06 (43 days).
