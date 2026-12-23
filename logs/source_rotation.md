@@ -210,3 +210,21 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-23 (daily)
+- opened: NVD API keyword sweeps — llama.cpp (2 new CVEs: CVE-2026-155920 CRITICAL 9.3 RPC OOB Dec 18, CVE-2026-158483 HIGH 8.8 RPC heap OOB Dec 23), ollama (1 new CVE: CVE-2026-152623 MEDIUM AudioMuse-AI SSRF Dec 15 — not directly Ollama), vllm (4 new CVEs: CVE-2026-151506/151508/151245 Dec 14, CVE-2026-154355 Dec 16), sglang (7 new CVEs: CVE-2026-126021 Dec 14, CVE-2026-156353/156593/156594/156352 Dec 21-22, CVE-2026-158327/158328 Dec 22).
+- opened: GHSA queries — llama.cpp (no new reviewed), vllm (2 new: CVE-2026-59719 High image OOM, CVE-2026-59718 Moderate tokenizer; both Dec 16), langflow (25 new Dec 17 all IBM Langflow OSS; 15 High, 5 Moderate, 2 Low).
+- opened: tool repos — llama.cpp/releases (b13630-b13643, Dec 22-23), Ollama/releases (v0.40.23-25, Dec 14-19), vLLM/releases (still v0.35.0), SGLang/releases (v1.0.1 Dec 22), ExLlamaV3/releases (v1.7.4-v1.7.5, Dec 13-19), Unsloth/releases (v0.1.935-v0.1.940, Dec 15-21).
+- opened: CISA AOF alert "Defending Against Malicious Use of Agentic Offensive Frameworks" (Nov 30, via govdelivery bulletin 434989d): CISA + Canadian Cyber Centre joint alert; names 5 AOFs.
+- opened: Microsoft Security Blog "ARTEX abuse expands as cybercriminals target financial sector" (Nov 6): Storm-3358 Cambodia-based, WISP/vshell/AdaptixC2 RATs.
+- opened: Wiz blog — 3 new AI-security posts: "Defending Against AI-Powered Attacks" (Dec 17), "Break the Identity Chain" (Dec 16), "Gemini Titanium" (Dec 16).
+- opened: Sysdig blog — 4 new AI-security posts: "AI agents grading their own homework" (Dec 21), "CLI Scanner MCP Mode" (Dec 21), "Why your coding agent looks like a C2 implant" (Dec 18), "Citizen developer: securing agentic AI" (Dec 18).
+- opened: Elastic Security Labs gen-AI topic page — no new posts since Dec 8.
+- opened: Anthropic research index — alignment reports (Dec 21), FlashProve (Dec 17); no new security-specific posts.
+- opened: Trail of Bits blog — Lean sandbox escape (Dec 22); no AI/ML security posts.
+- opened: CISA "Careful Adoption of Agentic AI Services" (rev Dec 11): 6-agency guidance.
+- opened via web search: government advisory check (ic3.gov, cisa.gov) — CISA AOF alert found, no new FBI FLASH since Nov 13.
+- not opened this run: DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (not attempted — search used instead), r/LocalLLaMA (degraded 15+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, awesome-lists.
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- degraded: arXiv cs.CR/2612 listing — not attempted (404 in prior 2 weeks; used web search for paper discovery instead).
+- daily coverage: first daily run since 2026-11-06 (47 days); opened ~20 sources; 14 new CVEs found across 3 projects.
