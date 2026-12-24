@@ -210,3 +210,20 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-24 (daily)
+- opened: NVD API keyword sweeps — llama.cpp (2 new CVEs Dec 18+23: CRITICAL RPC OOB + HIGH RPC heap OOB), vllm (4 new CVEs Dec 14-16: DoS/ReDoS), sglang (7 new CVEs Dec 14-23: unsafe deserialization + DoS), ollama (0 new).
+- opened: GHSA search listings — vllm published:>2026-12-12 (6 new advisories Dec 14-16 incl. 2 High), sglang published:>2026-12-12 (7 new advisories Dec 14-23 incl. 2 High + 1 unsafe deserialization), langflow published:>2026-12-03 (~311 new advisories Dec 17, all IBM Langflow OSS 1.0.0–1.13.4), ollama published:>2026-12-12 (0 new), open-webui published:>2026-12-12 (0 new).
+- opened: tool repos — llama.cpp/releases (b13673-b13683 Dec 23-24), Ollama/releases (v0.40.23-v0.40.26-rc1 Dec 14-24), vLLM/releases (still v0.35.0), SGLang/releases (v1.0.1 Dec 22), ExLlamaV3/releases (v1.7.4-v1.7.5 Dec 13-19), Unsloth/releases (v0.1.935-v0.1.941 Dec 15-23).
+- opened: CISA alert "Defending Against Malicious Use of Agentic Offensive Frameworks" (Nov 30, updated Dec 8/15) — formal US government alert naming ARTEX/Cairn/PentAGI/HexStrike/CyberStrikeAI; SIGMA detection rules Dec 15; 6-nation coalition. CITED in agentic-offensive-ops-001 evidence.
+- opened: Wiz blog index + "Defending Against AI-Powered Attacks" (Dec 17, cited) + "Loud, Fast, and Everywhere" (Oct 19, queued).
+- opened: Sysdig blog index + "Why your coding agent looks like a C2 implant" (Dec 18, cited in agentic-injection-001) + "Your AI agents are grading their own homework" (Dec 21, queued) + "CLI Scanner MCP Mode" (Dec 21, not on-axis).
+- opened: Trail of Bits blog — 2 posts (Cryptogrep, Lean sandbox escape); neither AI-security.
+- opened: Elastic Security Labs topics/generative-ai — no new AI posts since Dec 8.
+- opened: arXiv 2612.23265 (Dec 14): PI defenses as control protocols; queued.
+- opened: NVD CVE detail pages: CVE-2026-155920 (CVSS 9.3 CRITICAL), CVE-2026-158483 (CVSS 8.8 HIGH), CVE-2026-126021 (SGLang unsafe deserialization).
+- opened: government advisory search (FBI IC3, CISA) — CISA AOF alert found and cited.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, Anthropic research, huntr, ATLAS, arXiv cs.CR listing page, arXiv cs.CL, r/LocalLLaMA (degraded), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, community pulse, awesome-lists.
+- degraded: Wiz blog direct URLs — "cyber incident velocity" (Dec 23) returned 404 (slug mismatch); URL discovery via search found alternative slug for Dec 17 post.
+- degraded: arXiv cs.CR listing — not attempted (404 in prior 2 weeks).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
