@@ -210,3 +210,21 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-25 (daily — first daily since 2026-11-06)
+- opened: NVD API keyword sweeps — llama.cpp (2 new CVEs: CVE-2026-155920 CVSS 9.3 RPC OOB Dec 18, CVE-2026-158483 RPC OOB Dec 23), vllm (4 new CVEs: ReDoS ×2, speculative decoding DoS, int8 MoE integer overflow Dec 14-16), sglang (7 new CVEs: pickle RCE, video API, compressed data, resource allocation ×2, LoRA DoS, Qwen3-VL crash Dec 14-23), ollama (0 new, 1 AudioMuse-AI unrelated), lmdeploy (0 new).
+- opened: GHSA search listings — vllm published:>2026-12-13 (6 new: 2 High, 4 Moderate); sglang published:>2026-12-13 (7 new: 2 High, 4 Moderate, 1 Low); langflow published:>2026-12-13 (311 new, Dec 17 IBM bulletin: 17 High on first page); open-webui published:>2026-12-13 (0 new after Dec 13).
+- opened: tool repos — llama.cpp/releases (b13701-b13710 Dec 24-25, no security fixes), Ollama/releases (v0.40.23-v0.40.26 Dec 14-24, no security fixes), vLLM/releases (still v0.35.0 Dec 8), SGLang/releases (v1.0.1 Dec 22), ExLlamaV3/releases (v1.7.4-v1.7.6 Dec 13-25, faster GEMM, sysmem offload), Unsloth/releases (v0.1.935-v0.1.942-beta Dec 15-24, DeepSeek-V4.1-Flash, Qwen4, Git integration), garak/releases (v0.18.0 Dec 4, AgentBreaker probe).
+- opened: Wiz blog index (7 new posts Dec 14-23) — "Cyber Incident Velocity" (Dec 23, 4.5× IR requests, cited in notes), "Defending Against AI-Powered Attacks" (Dec 17, 44 platforms, cited in notes), "Santa's Second List" (Dec 23, queued), "Gemini Titanium" (Dec 16, queued).
+- opened: Sysdig blog index + 3 posts: "Why your coding agent looks like a C2 implant" (Dec 18, cited), "Your AI agents are grading their own homework" (Dec 21, queued), "CLI Scanner MCP Mode" (Dec 21, queued).
+- opened: CISA advisory via GovDelivery — CISA alert "Defending Against Malicious Use of Agentic Offensive Frameworks" (Dec 1, joint with Canadian CCCS, cited in agentic-offensive-ops-001 evidence).
+- opened: Elastic Security Labs topics/generative-ai — no new AI-security posts since Dec 8.
+- opened: Trail of Bits blog — no new AI-security posts (Cryptogrep Dec 23, Lean sandbox Dec 22 — not AI).
+- opened: Anthropic research index — no new AI-security posts (alignment reports Dec 21, FlashProve Dec 17 — not directly on-axis).
+- opened: arXiv papers — 2612.05593 (PvP tool poisoning defense, Dec 3, in notes), 2612.16868 (malicious MCP packages, Dec 10, queued).
+- opened: NVD CVE detail pages — CVE-2026-155920 (CVSS 9.3 CRITICAL, cited), CVE-2026-126021 (SGLang pickle RCE, queued).
+- opened: Langflow advisory GHSA-896f-cx75-8qh4 (CVE-2026-141292 High 7.5 DoS), GHSA-5h9q-qpwj-p8mj (CVE-2026-135900 High 7.4 auth bypass).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (not attempted — used search instead), r/LocalLLaMA (degraded 15+ runs), promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, community pulse beyond web search, awesome-lists.
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- degraded: arXiv cs.CR listing — not attempted (used web search instead; listing has been 404 for 3+ weeks).
+- run coverage: first daily in 49 days; opened ~20 sources; 13 new CVEs discovered; 1 stage promotion (agentic-offensive-ops-001 → mainstreaming).
