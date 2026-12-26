@@ -1,60 +1,61 @@
 # AI-ML-RedTeam Radar
 
 ![trends](https://img.shields.io/badge/trends-5-3266ad?style=flat-square)
-![accelerating](https://img.shields.io/badge/accelerating-3-e8590c?style=flat-square)
+![accelerating](https://img.shields.io/badge/accelerating-2-e8590c?style=flat-square)
+![mainstreaming](https://img.shields.io/badge/mainstreaming-1-d6336c?style=flat-square)
 ![dormant](https://img.shields.io/badge/dormant-1-868e96?style=flat-square)
-![watchlist](https://img.shields.io/badge/watchlist-19-6c757d?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--12--13-2f9e44?style=flat-square)
+![watchlist](https://img.shields.io/badge/watchlist-22-6c757d?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--26-2f9e44?style=flat-square)
 
 Autonomous tracker of the AI/ML security frontier — local & self-hosted model stacks, LLM
 red teaming, AI supply-chain security, AI-assisted offense/defense, and AI security
 standards — curated for a red team operator working with local models. Derived from
 [TRENDS.md](TRENDS.md); regenerated on every scan.
 
-## Since last scan (2026-12-13, weekly)
+## Since last scan (2026-12-26, daily)
 
-- **ai-supplychain-001** DEMOTED accelerating→**dormant**: last evidence 2026-11-17 (26 days, past 21-day threshold). First dormancy in ledger history. Archive at 45 days (Jan 1) if no revival.
-- **local-inference-001** (accelerating, held): 14 new CVEs in one week — largest single-week count in radar history. 9 llama.cpp (ZDI batch Dec 10, all RCE-class: UAF/heap-buffer-overflow via GGUF IQ1_S/IQ4_NL/Q4_K), 1 vLLM (resource limit bypass), 4 SGLang (DoS + missing auth). llama.cpp b13171, Ollama v0.40.22, vLLM v0.35.0 (24 security PRs), SGLang v1.0.0.
-- **agentic-offensive-ops-001** (accelerating, held): +2 primaries (GTIG/Mandiant Oct 30, CSA Nov 16). Now ≥10 independent orgs document ARTEX. Strongest trend in the ledger.
-- **agentic-injection-001** (accelerating, held): No new evidence (last: Dec 3). Watching.
-- **llm-frontend-001** (emerging, held): No new evidence (last: Dec 3). Watching.
-- **Queue**: 19 live (+5, -3 dropped/promoted, -2 routed to study_shelf); 2 W49 amendments applied.
+- **agentic-offensive-ops-001** PROMOTED accelerating→**mainstreaming**: CISA joint advisory (Nov 30/Dec 1) with Canadian Cyber Centre; ARTEX in MITRE ATT&CK (S9069); GTIG documents first fully automated exploitation; Wiz reports 4.5× IR surge. ≥12 independent orgs. First trend to reach mainstreaming.
+- **local-inference-001** (accelerating, held): 13 new CVEs in 13 days — 2 llama.cpp RPC CRITICAL (CVE-2026-155920 CVSS 9.3, CVE-2026-158483), 4 vLLM, 7 SGLang (incl. pickle RCE). vLLM v0.36.0, SGLang v1.0.1, llama.cpp b13718, Ollama v0.40.26, LocalAI v5.3.1.
+- **agentic-injection-001** (accelerating, held): 2 new December arXiv papers — recovery-aware PI survives snapshot restore (24–34% residual), delegation-as-forgery in coding agents (171/286 compromised).
+- **llm-frontend-001** (emerging, held): 25+ new Langflow GHSAs (Dec 17). LocalAI v5.3.1 auth/XSS/MCP fixes — now 7th project.
+- **ai-supplychain-001** (dormant, held): 39 days silent. Archive at 45 days (Jan 1).
+- **Queue**: 22 live (+8 new); study_shelf +2 (Unsloth v0.1.942, ExLlamaV3 v1.7.6).
 
 ## Trends
 
-seed 0 · emerging 1 · accelerating 3 · mainstreaming 0 · dormant 1
+seed 0 · emerging 1 · accelerating 2 · mainstreaming 1 · dormant 1
 
 | Trend | Stage | Latest signal |
 |---|---|---|
-| [Self-hosted inference server attack surface (GGUF parsing, server UAFs, unauth APIs)](TRENDS.md#trends) | accelerating | [2026-12-12](https://nvd.nist.gov/vuln/detail/CVE-2026-150648) — SGLang MoriKV missing auth; part of 14-CVE weekly batch across llama.cpp/vLLM/SGLang (9+1+4) |
-| [Agentic prompt-injection & agent-subsystem attacks (tools, skills, memory, hooks)](TRENDS.md#trends) | accelerating | [2026-12-03](https://arxiv.org/abs/2612.04847) — PI as systemic vulnerability: 2,100-trial study; memory poisoning 94% ASR; architectural controls reduce to 11% |
-| [Autonomous AI-agent offensive operations & LLMjacking campaigns (ARTEX, CyberStrikeAI)](TRENDS.md#trends) | accelerating | [2026-11-25](https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn) — Wiz Intent IDs; ≥10 orgs now document ARTEX incl. FBI, GTIG/Mandiant, CSA |
-| [Self-hosted LLM front-end, gateway & RAG-UI app-layer advisories](TRENDS.md#trends) | emerging | [2026-12-03](https://github.com/advisories?query=langflow+published%3A%3E2026-11-01) — 29 new Langflow GHSAs: 2 Critical 9.9 (sandbox escape, module import RCE) + MCP tool-call/listing code execution |
-| [AI model & pipeline supply-chain attacks (model hubs, diffusers, deployment artifacts)](TRENDS.md#trends) | dormant | [2026-11-17](https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi) — Microsoft agent-framework PyPI compromise; 26 days silent, archive at 45 |
+| [Autonomous AI-agent offensive operations & LLMjacking (ARTEX, CyberStrikeAI)](TRENDS.md#trends) | **mainstreaming** | [2026-12-23](https://wiz.io/blog/ai-cyber-incident-trends-data) — Wiz: 4.5× IR surge; CISA joint advisory; MITRE ATT&CK S9069; ≥12 orgs |
+| [Self-hosted inference server attack surface (GGUF parsing, server UAFs, unauth APIs)](TRENDS.md#trends) | accelerating | [2026-12-23](https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-158483) — llama.cpp RPC OOB via undersized tensor strides; 13 CVEs in 13 days across 3 projects |
+| [Agentic prompt-injection & agent-subsystem attacks (tools, skills, memory, hooks)](TRENDS.md#trends) | accelerating | [2026-12-19](https://arxiv.org/abs/2612.31782) — Recovery-aware PI survives snapshot restore (24–34% residual harm); delegation-as-forgery (171/286 compromised) |
+| [Self-hosted LLM front-end, gateway & RAG-UI app-layer advisories](TRENDS.md#trends) | emerging | [2026-12-23](https://github.com/mudler/LocalAI/releases) — LocalAI v5.3.1 auth+XSS+MCP fixes; 25+ new Langflow GHSAs Dec 17; 7th independent project |
+| [AI model & pipeline supply-chain attacks (model hubs, diffusers, deployment artifacts)](TRENDS.md#trends) | dormant | [2026-11-17](https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi) — 39 days silent; archive at 45 |
 
 ## Tools & releases
 
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — b13171 (2026-12-11); 9 new CVEs Dec 10 (ZDI batch: RCE/DoS via GGUF IQ1_S/IQ4_NL/Q4_K); security floor: ≥b12659
-- **[Ollama](https://github.com/ollama/ollama)** — v0.40.22 (2026-12-05, Qwen4-35B-A3B, llama.cpp b12973); security floor: ≥0.35.0
-- **[vLLM](https://github.com/vllm-project/vllm)** — v0.35.0 (2026-12-08); 24 security PRs (auth bypass fix, CUDA pointer widening, zip/video pre-decode); Python 3.14, CUDA 13.2.1; security floor: ≥0.31.0
-- **[SGLang](https://github.com/sgl-project/sglang)** — v1.0.0 (2026-12-04); hardened admin routes + 4 new CVEs Dec 9-12; DeepSeek on 16GB GPU; 45+ GHSAs total
-- **[LocalAI](https://github.com/mudler/LocalAI)** — v4.12.1 (2026-10-23, security-only: SSRF hardening)
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — b13718 (2026-12-26); 2 new RPC CVEs (155920 CVSS 9.3, 158483); security floor: ≥b13657
+- **[Ollama](https://github.com/ollama/ollama)** — v0.40.26 (2026-12-24); v0.40.25 control-token tokenization fix; security floor: ≥0.35.0
+- **[vLLM](https://github.com/vllm-project/vllm)** — v0.36.0 (2026-12-25); 4 new CVEs (ReDoS, int overflow, DoS); security floor: ≥0.34.0
+- **[SGLang](https://github.com/sgl-project/sglang)** — v1.0.1 (2026-12-22); 7 new CVEs incl. pickle RCE (CVE-2026-126021); security floor: ≥1.0.1
+- **[LocalAI](https://github.com/mudler/LocalAI)** — v5.3.1 (2026-12-23); auth enforcement fix, SVG XSS fix, MCP tool restriction, CORS hardening
+- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — v1.7.6 (2026-12-25): sparse-MLA K/V offloading, faster GEMM, ROCm fixes; RTX 4070 Ti relevant
+- **[Unsloth](https://unsloth.ai)** — v0.1.942 (2026-12-24): DeepSeek-V4.1-Flash on 64GB via SSD streaming; Qwen4 48K on 8-10GB GPUs; Gemma 4 E4B on 8GB; DPO/KTO 40% faster; RTX 4070 Ti relevant
 - **[garak](https://github.com/NVIDIA/garak)** — v0.17.1 (2026-10-16)
 - **[promptfoo](https://github.com/promptfoo/promptfoo)** — 0.125.1 (2026-10-25); note: acquired by OpenAI (Mar 2026)
-- **[transformers](https://github.com/huggingface/transformers)** — v5.23.0 (2026-11-13, Jinja sandbox hardening in v5.22.2)
-- **[PyRIT](https://github.com/microsoft/PyRIT)** — v1.2.0 (2026-11-13); CoPyRIT GUI, GOAT/A2A targets, ASSERT scoring
-- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — v1.7.3 (2026-12-12): sysmem offloading for QSA/DSA cache, reduced VRAM for MLA models; RTX 4070 Ti relevant
-- **[Unsloth](https://unsloth.ai)** — v0.1.934-beta (2026-12-12): 29% VRAM cut via GGUF int8 base, RTX 30/40 LoRA 1.6× faster, Qwen4-35B-A3B on free Colab T4; RTX 4070 Ti relevant
+- **[transformers](https://github.com/huggingface/transformers)** — v5.23.0 (2026-11-13)
+- **[PyRIT](https://github.com/microsoft/PyRIT)** — v1.2.0 (2026-11-13); CoPyRIT GUI, GOAT/A2A targets
 
 ## Worth studying
 
-- [vLLM v0.35.0: 24 security PRs + auth bypass fix](https://github.com/vllm-project/vllm/releases) — vLLM (2026-12-08): strongest security release in vLLM history; auth middleware bypass via --root-path fixed.
-- [Unsloth v0.1.930-934: 29% VRAM cut + LoRA on RTX 30/40 1.6× faster](https://github.com/unslothai/unsloth/releases) — Unsloth (2026-12-07–12): GGUF int8 base cuts 29% peak VRAM; RTX 30/40 LoRA 1.57-1.65× faster.
-- [ExLlamaV3 v1.7.1-1.7.3: sysmem offloading + VRAM reductions](https://github.com/turboderp-org/exllamav3/releases) — ExLlamaV3 (2026-12-07–12): sysmem offloading for QSA/DSA cache (Qwen4, DSv4.1).
+- [Unsloth v0.1.935-942: DeepSeek-V4.1-Flash on 64GB + Qwen4 48K on 8GB GPUs](https://github.com/unslothai/unsloth/releases) — Unsloth (2026-12-15–24): SSD streaming, 48K context on consumer GPUs, Gemma 4 on 8GB, DPO 40% faster. RTX 4070 Ti relevant.
+- [ExLlamaV3 v1.7.4-1.7.6: sparse-MLA K/V offloading + faster GEMM](https://github.com/turboderp-org/exllamav3/releases) — ExLlamaV3 (2026-12-13–25): system-RAM K/V offloading for sparse-MLA; faster quantization; consumer-GPU relevant.
+- [vLLM v0.35.0: 24 security PRs + auth bypass fix](https://github.com/vllm-project/vllm/releases) — vLLM (2026-12-08): strongest security release in vLLM history.
 - [SGLang v1.0.0: hardened admin routes + DeepSeek on 16GB GPU](https://github.com/sgl-project/sglang/releases) — SGLang (2026-12-04): DeepSeek-V4-Flash on single 16GB GPU at ~14 tok/s.
 - [FBI FLASH on ARTEX](https://www.ic3.gov/csa/2026/261113.pdf) — FBI (2026-11-13): formal advisory; 1,600+ exposed consoles; privileged access in <3 hours.
 - [Elastic Security 9.6: 143 AI Detection Rules](https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp) — Elastic (2026-11-23): first vendor operationalizing AI-agent defense at scale.
-- [Look Here, Then Decide: Small Decision Models at Scale on Commodity GPUs](https://arxiv.org/abs/2611.16565) — arXiv (2026-11-13): Intern-Decision-4B finds 187 memory-safety vulns; 9.8 decisions/sec on RTX 4090.
+- [Look Here, Then Decide: Small Decision Models at Scale on Commodity GPUs](https://arxiv.org/abs/2611.16565) — arXiv (2026-11-13): Intern-Decision-4B finds 187 memory-safety vulns; runs on RTX 4090.
 - [SideTaskBench: Unauthorized Side-Task Delivery in Coding Agents](https://arxiv.org/abs/2611.14548) — arXiv (2026-11-13): coding agents deliver unauthorized work ~40% of the time.
 
 ## How it works
@@ -70,4 +71,4 @@ their significance. It tracks artifacts — it is not a runbook and stores no op
 payloads or jailbreak strings.
 
 ---
-[Ledger](TRENDS.md) · [Observation queue](TRENDS.md#observation_queue) · [Reports](reports/) · [Latest daily](reports/2026-11-06.md) · [Latest weekly](reports/weekly/2026-W50.md) · [Weekly reports](reports/weekly/) · [Source rotation log](logs/source_rotation.md) · [Calibration](logs/calibration.md)
+[Ledger](TRENDS.md) · [Observation queue](TRENDS.md#observation_queue) · [Reports](reports/) · [Latest daily](reports/2026-12-26.md) · [Latest weekly](reports/weekly/2026-W50.md) · [Weekly reports](reports/weekly/) · [Source rotation log](logs/source_rotation.md) · [Calibration](logs/calibration.md)
