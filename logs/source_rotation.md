@@ -210,3 +210,12 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments applied: GTIG/Mandiant and CSA added to SOURCES.md; government advisory check added to routines/daily.md.
 - week coverage: 0/7 dailies ran (scheduler outage persists 12+ weeks); weekly opened ~14 sources.
+
+## 2026-12-27 (W52 weekly)
+
+- opened: NVD API (CVEs for llama.cpp, vllm, sglang, langflow, ollama), GHSA (langflow), Sysdig blog (coding agent C2 post Dec 18), CISA GovDelivery (joint advisory), MITRE ATT&CK (S9069), Corgea research (Langflow 57 CVEs), The Hacker News (PyMilvus compromise), arXiv (2612.11607 timeline paper), llama.cpp releases (b13729), Ollama releases (v0.40.26), vLLM releases (v0.36.0), SGLang releases (v1.0.1), ExLlamaV3 releases (v1.7.6), Unsloth releases (v0.1.942).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (still 404), r/LocalLLaMA (degraded 14+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, Wiz blog (no new posts in scan window), GTIG/Mandiant, CSA, Elastic, Sophos, community pulse, awesome-lists.
+- degraded: arXiv cs.CR/2612 listing — 404 (6+ consecutive weeks).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
+- week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
