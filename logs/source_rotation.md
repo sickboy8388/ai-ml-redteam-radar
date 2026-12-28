@@ -219,3 +219,25 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
 - week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
+
+## 2026-12-28 (daily)
+- opened: NVD API keyword sweeps — llama.cpp (3 known CVEs, no new), vllm (4 known, no new), sglang (7 known, no new), ollama (1 AudioMuse-AI SSRF, not in-scope).
+- opened: GHSA search listings — langflow (25 advisories Dec 17, all previously captured), vllm (2 new: CVE-2026-59719 High oversized images, CVE-2026-59718 Moderate tokenizer consumption; both pre-0.25.0), sglang (7 known, no new), open-webui (no new since Dec 10).
+- opened: tool repos — llama.cpp/releases (b13734-b13743 Dec 27-28, SYCL/CUDA/OpenCL optimizations, no security fixes), Ollama/releases (still v0.40.26), vLLM/releases (still v0.36.0), SGLang/releases (still v1.0.1), ExLlamaV3/releases (still v1.7.6), Unsloth/releases (still v0.1.942).
+- opened: Sysdig blog index + "Your AI agents are grading their own homework" (Dec 21; vendor marketing, reiterates 82% credential read gap + Team8 survey stats; queued).
+- opened: Wiz blog index + "Cyber Incident Velocity" (Dec 23; 4.5x IR surge, NemesIIS campaign, 3.2x public incident rate; queued — stats-only, no new TTPs/CVEs).
+- opened: Elastic Security Labs topics/generative-ai — no new posts since Dec 8.
+- opened: Trail of Bits blog — no AI-security posts (Dec 22 Lean sandbox escape, Dec 23 Cryptogrep; not on-axis).
+- opened: Anthropic research — "Sharing our current approach to aligning Claude" (Dec 21; alignment methodology, not security/red-team).
+- opened: arXiv 2612.31782 (Dec 19, recovery-aware prompt injection; cited in agentic-injection-001).
+- opened: arXiv 2612.39352 (Dec 23, BabelTox multilingual tool-poisoning benchmark; queued).
+- opened: arXiv 2612.38785 (Dec 23, PAJ pruning-activated jailbreak backdoors; study_shelf).
+- opened: AgentSafety-Papers GitHub tracker — ~15 agent-security papers Dec 22-24 catalogued (individual abstracts not opened; queued as batch lead).
+- opened: CISA GovDelivery bulletin 41544ff — May 1 2026 agentic AI guidance (old; no new Dec CISA advisory found).
+- web search: government advisory check (ic3.gov/cisa.gov AI agent LLM Dec 2026) — secondary coverage only; no new primary beyond Nov 30 CISA advisory already captured.
+- web search: arXiv AI security December 2026 — mixed results; paper tracker more effective than search for this lane.
+- web search: GitHub new AI security red team tools December 2026 — no new December 2026 tool releases found.
+- web search: Wiz blog URL discovery — found correct slug for Cyber Incident Velocity (ai-cyber-incident-trends-data).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry not due), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (still degraded), r/LocalLLaMA (degraded 14+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, GTIG/Mandiant, CSA, community pulse, awesome-lists.
+- degraded: arXiv cs.CR/2612 listing — still 404 (6+ consecutive weeks); paper tracker used as fallback.
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
