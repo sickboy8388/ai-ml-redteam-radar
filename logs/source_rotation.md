@@ -219,3 +219,20 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
 - week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
+
+## 2026-12-29 (daily)
+
+- opened: llama.cpp/releases (b13758-b13793, Dec 28-29), Ollama/releases (still v0.40.26), vLLM/releases (still v0.36.0), SGLang/releases (still v1.0.1), LocalAI/releases (v5.3.1 Dec 23), ExLlamaV3/releases (still v1.7.6), Unsloth/releases (v0.1.943 Dec 28).
+- opened: NVD API keyword sweeps — llama.cpp (1 existing CVE-2026-160148 Dec 27), vllm (0 new), sglang (0 new), ollama (0 new). All Dec 27-29 window.
+- opened: GHSA search listings — langflow (25 results, all Dec 17), vllm (0 new after Dec 25), sglang (2 existing CVE-2026-158327/158328 Dec 23), ollama (1 code-ollama Low Dec 28, not Ollama core).
+- opened: FBI PSA I-120526-PSA (Dec 5, ic3.gov, via secondary TheHackerWire then primary ic3.gov): 102 IOC IPs, ARTEX detection fingerprints, malware associations.
+- opened: Wiz blog index + 2 posts: "Cyber Incident Velocity" (Dec 23, 3.2× incident YoY), "Santa's Second List" (Dec 23, product marketing, no data).
+- opened: Sysdig blog index + 1 post: "AI agents grading their own homework" (Dec 21, reiterates 82% credential gap).
+- opened: Corgea research: Open Interpreter CI secret dump (Dec 22, SafeDep discovery, secondary analysis).
+- opened: JFrog research: Xinference PyPI compromise (Apr 2026, TeamPCP, historical find).
+- opened: Trail of Bits blog (no AI-security posts after Dec 20), Elastic Security Labs generative-ai topic (no posts after Dec 13), Anthropic research index (alignment post Dec 21, not security-axis).
+- opened: CISA/FBI government advisory search (confirmed FBI PSA Dec 5, CISA agentic AI guidance update Dec 11).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (still 404), r/LocalLLaMA (degraded 14+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, community pulse, awesome-lists, GTIG/Mandiant, CSA.
+- degraded: arXiv cs.CR listing — still 404 (7+ consecutive weeks).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- daily coverage: ~18 sources opened; first daily run to fire in 15+ weeks.
