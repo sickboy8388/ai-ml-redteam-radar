@@ -219,3 +219,19 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
 - week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
+
+## 2026-12-30 (daily — FIRST daily run since scheduler outage)
+- opened: NVD API keyword sweeps — llama.cpp (3 results, all already captured W52), vllm (1 result, already captured), sglang (6 results, all already captured), ollama (0), lmdeploy (0), "LM Studio" (0).
+- opened: GHSA search listings — langflow published:>2026-12-17 (0 new), vllm published:>2026-12-25 (0 new), ollama published:>2026-12-24 (1 result: CVE-2026-160496 Low, ai-action code-ollama, not Ollama core), sglang published:>2026-12-22 (2 results, both already captured W52), open-webui published:>2026-12-10 (0 new), **litellm published:>2026-12-01 (18+ new GHSAs across 2 pages, incl. Critical CVE-2026-145672 CVSS4 10.0 — MAJOR FIND)**.
+- opened: GHSA individual advisories — GHSA-qwjr-vrvc-999g (LiteLLM CVE-2026-145672, Critical 10.0), GHSA-579g-pw74-57h7 (CVE-2026-156181, High SSRF), GHSA-mmg9-chh2-hppr (CVE-2026-147680, High deployment injection), GHSA-r292-cv88-8fr7 (CVE-2026-136535, High MCP command injection), GHSA-gw7c-8jfv-4mj2 (CVE-2026-30623, Critical MCP RCE), GHSA-6wvf-77m9-58rm (CVE-2026-37004, Critical SSTI).
+- opened: tool repos — llama.cpp/releases (b13800-b13810, Dec 29; b13808 adds 0600 file mode on prompt cache), Ollama/releases (still v0.40.26), vLLM/releases (still v0.36.0), SGLang/releases (still v1.0.1), ExLlamaV3/releases (still v1.7.6), Unsloth/releases (v0.1.943-beta Dec 28: Dynamic v3.5 + Qwen4-35B-A3B on 12GB RTX 40), transformers/releases (still v5.27.1 Dec 11).
+- opened: Wiz blog index — no new posts since Dec 23.
+- opened: Sysdig blog index — no new AI-security posts since Dec 21.
+- opened: Trail of Bits blog — no new posts since Dec 23.
+- opened: Anthropic research index — no new posts since Dec 23.
+- opened: Elastic Security Labs generative-ai topic — no new posts since Dec 8.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (still 404 assumed), r/LocalLLaMA (degraded 15+ runs), garak releases, promptfoo releases, PyRIT releases, LocalAI releases, GTIG/Mandiant, CSA, Sophos, community pulse, awesome-lists.
+- web search: government advisories (CISA/FBI, no new post-W52), arXiv AI security Dec 2026 (no 2612-prefixed results), general AI ML security Dec 28-30 (no new items), GitHub discovery (no new tools).
+- degraded: arXiv cs.CR listing — assumed still 404 (not attempted; web search fallback returned no Dec 2026 papers).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- run note: FIRST daily since scheduler outage began. Full web access confirmed. Major find: LiteLLM advisory batch missed by weekly scans (GHSA litellm query not in weekly rotation until now).
