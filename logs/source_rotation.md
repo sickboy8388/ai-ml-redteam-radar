@@ -219,3 +219,22 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
 - week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
+
+## 2026-12-31 (daily — FIRST daily since 2026-11-06)
+- opened: NVD API keyword sweeps — llama.cpp (3 results, all known Dec 18-27), vllm (0 new), sglang (6 results, all known Dec 21-22), ollama (2 results = ARTEX CVEs via keyword match), langflow (43 results, all from Dec 17), lmdeploy (0 new), LM Studio (0 new).
+- opened: GHSA — langflow (nothing after Dec 17), vllm (nothing after Dec 25).
+- opened: tool repos — llama.cpp/releases (b13843-b13852, Dec 30-31, no security fixes), Ollama/releases (still v0.40.26), vLLM/releases (still v0.36.0), SGLang/releases (still v1.0.1), ExLlamaV3/releases (still v1.7.6), Unsloth/releases (v0.1.943-944 Dec 28-30, consumer GPU improvements).
+- opened: NVD CVE detail — CVE-2026-162811 (ARTEX sandbox bypass), CVE-2026-162830 (ARTEX credential exposure). Both Dec 31, fixed v0.7.3.
+- opened: GHSA — GHSA-885h-fmj2-4vq5 (ARTEX sandbox), GHSA-vcmh-866g-f4x2 (ARTEX credential exposure).
+- opened: arXiv abstract — 2612.12436 SRGuard (Dec 8/16, IPI defense for LLM agents). Found via web search fallback (listing page still 404).
+- opened: Anthropic research index — 2 new posts: "Sharing our current approach to aligning Claude" (Dec 21), "Progress on FlashProve" (Dec 17). Neither is attack/red-team research.
+- opened: Trail of Bits blog — 5 Dec posts; "A patching playbook" (Dec 8) tagged AI but not on-axis.
+- opened: Elastic Security Labs AI topic page — no new posts after Dec 13.
+- opened: Wiz Cloud Threats Retrospective 2026 — published Apr 9, covers 2025 incidents; no new December AI security findings.
+- opened: The Hacker News PyMilvus article — covers Open Interpreter CI compromise (Dec 22); routed to ai-supplychain-001 notes.
+- opened (web search): CISA/FBI/IC3 AI advisories — no new advisories beyond Nov 30 joint advisory already in ledger; GAO-27-108458 (Nov 2026) on AI+cyber found but not opened.
+- opened (web search): Sysdig blog Dec 2026 — JADEPUFFER (Jul 2026, background); "Why your coding agent looks like a C2" (Dec 18, already queued); no new Dec findings.
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry not due), Protect AI (monthly retry not due), HiddenLayer (monthly retry not due), Lakera, huntr, ATLAS, arXiv cs.CL, arXiv cs.CR listing page (still 404), r/LocalLLaMA (degraded 15+ runs), garak releases, promptfoo releases, PyRIT releases, transformers releases, LocalAI releases, GTIG/Mandiant, CSA, Sophos, community pulse, awesome-lists.
+- degraded: arXiv cs.CR/2612 listing — still 404; web search fallback found SRGuard (1 paper).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- rotation note: Anthropic + Trail of Bits + Elastic rotated in as vendor blogs this run. Next run should rotate in Microsoft AI Red Team + DeepMind + Sysdig direct.
