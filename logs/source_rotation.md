@@ -219,3 +219,17 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
 - week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
+
+## 2027-01-01 (daily — FIRST daily in 56 days)
+
+- opened: tool repos — llama.cpp/releases (v1.3.0 Dec 31, b13869-b13880 Dec 31-Jan 1), Ollama/releases (still v0.40.26), vLLM/releases (still v0.36.0), SGLang/releases (still v1.0.1), ExLlamaV3/releases (still v1.7.6), Unsloth/releases (v0.1.943-v0.1.945 Dec 28-31), transformers/releases (v5.24.0-v5.27.1 Nov 21-Dec 11).
+- opened: NVD API keyword sweeps — llama.cpp (3 CVEs, all already in W52), vllm (0 new), sglang (6 CVEs, all already in W52), ollama (2 ARTEX CVEs Dec 31: CVE-2026-162811, CVE-2026-162830), langflow (0 new). NVD CVE detail pages opened for both ARTEX CVEs.
+- opened: GHSA search listings — sglang published:>2026-12-22 (2 newly reviewed: CVE-2026-15978 Critical, CVE-2026-15977 High), vllm published:>2026-12-27 (0 new), ollama published:>2026-12-22 (0 new).
+- opened: ARTEX GitHub security advisories page (10+ GHSAs Dec 30).
+- opened: Wiz blog index (no new posts since Dec 23), Sysdig blog index (no new posts since Dec 21), Elastic Security Labs /topics/generative-ai (no new posts since Dec 8), Anthropic research index (latest relevant: Dec 21 alignment post), Trail of Bits blog (no new AI posts), DeepMind blog (found "Bringing real-time security oversight to AI agents" Dec 21 — opened via search + primary URL).
+- opened: CISA GovDelivery agentic AI guidance (May 1, 2026 — not new, pre-dates tracking).
+- opened: Open Interpreter incident — malwaretips.com report opened (Dec 22 CI compromise verified).
+- degraded: arXiv cs.CR listing — still 404 (7+ consecutive weeks).
+- degraded: r/LocalLLaMA — not attempted (degraded 15+ consecutive runs).
+- not opened this run: Microsoft AI Red Team, OpenAI (monthly retry), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, GTIG/Mandiant, CSA, huntr, ATLAS, arXiv cs.CL, garak releases, promptfoo releases, PyRIT releases, LocalAI releases, community pulse (HN web search only), awesome-lists (web search only).
+- rotating vendor blogs this run: DeepMind (opened, 1 relevant post), Elastic (opened, no new), Sysdig (opened, no new). Next rotation: Lakera, GTIG/Mandiant, CSA.
