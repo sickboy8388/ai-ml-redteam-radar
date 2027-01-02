@@ -219,3 +219,18 @@ logs/source_rotation.md
 - degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
 - amendments proposed: (1) arXiv Semantic Scholar fallback, (2) defense-tooling trend seed evaluation.
 - week coverage: 0/14 dailies ran (scheduler outage persists 14+ weeks); weekly opened ~16 sources.
+
+## 2027-01-02 (daily)
+- opened: NVD API keyword sweeps — llama.cpp (2 known CVEs in window), vllm (0 new), sglang (6 known CVEs), ollama (2 new ARTEX CVEs: CVE-2026-162811/162830 Dec 31), langflow (0 new).
+- opened: GHSA search listings — sglang (2 NEW reviewed advisories Dec 30: GHSA-cpqq-22v3-2wfm Critical 9.1 weight exfil/tamper, GHSA-r8xv-p3w3-58q4 High 7.5 API key disclosure); vllm (0 new); ollama (0 new); langflow (0 new).
+- opened: tool repos — llama.cpp/releases (b13882–b13895 Jan 1, b13885 audio hardening), Ollama/releases (still v0.40.26), vLLM/releases (still v0.36.0), SGLang/releases (still v1.0.1), ExLlamaV3/releases (v1.8.0 Jan 2), Unsloth/releases (v0.1.943–v0.1.945 Dec 28–31, v0.1.944 GGUF safety scanner).
+- opened: arXiv cs.CR recent listing (HEALED after 6+ weeks of 404!) — 16+ on-axis papers in 2612.5xxxx range. Abstracts opened: 2612.50997 (Two Parsers tool-call governance bypass, cited), 2612.50417 (MoE router extraction, queued), 2612.50228 (AgentS²Range agent cyber attacks), 2612.49886 (AI Worms INFOCOM 2027, queued).
+- opened: Wiz blog index (no new posts after Dec 27), Sysdig blog index (2 Dec 21 posts: AI agents grading homework, CLI Scanner MCP Mode), Trail of Bits blog (no AI posts since Dec 23), Anthropic research (4 posts Dec 21–23, none security-related), Elastic Security Labs topics/generative-ai (no posts after Dec 15).
+- opened: CISA/FBI government advisory search (no new advisories beyond existing CISA joint advisory Nov 30 and FBI FLASH Nov 13).
+- opened: Sysdig CLI Scanner MCP Mode post (Dec 21, queued — MCP integration for container scanning, not MCP security tool).
+- opened: NVD ARTEX CVE detail pages (CVE-2026-162811 sandbox escape, CVE-2026-162830 credential exposure — first CVEs in ARTEX itself).
+- opened: SGLang GHSA detail pages (GHSA-cpqq-22v3-2wfm and GHSA-r8xv-p3w3-58q4 — full details extracted).
+- degraded: r/LocalLLaMA — not attempted (degraded 14+ consecutive runs).
+- not opened this run: Microsoft AI Red Team, DeepMind, OpenAI (monthly retry per W48), Protect AI (monthly retry), HiddenLayer (monthly retry), Lakera, huntr, ATLAS, arXiv cs.CL, LocalAI releases, garak releases, promptfoo releases, PyRIT releases, transformers releases, GTIG/Mandiant, CSA, Sophos, community pulse, awesome-lists.
+- healed: arXiv cs.CR recent listing — 200 OK, full listing loaded, 16+ on-axis papers extracted.
+- first daily run since 2026-11-06 (57-day gap; scheduler outage persists but this run fired).
